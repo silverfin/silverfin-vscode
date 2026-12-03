@@ -436,12 +436,12 @@
   "unreconciled tag": {
     "prefix": "unreconciled",
     "body": "{% unreconciled ${1:value} as:indicator unreconciled_text:${2:description} %}",
-    "description": "Unreconciled tags are used to indicate whether or not a template in the working papers\n(account or reconciliation template) is reconciled;\nthis is used quite often and has a direct impact on the progress of the working papers.\nWhen the formula within an unreconciled tag has zero as an outcome (not to be mistaken for empty),\nthe template will be fully reconciled and a green dot will be visible at the template level."
+    "description": "With indicator: Unreconciled tags are used to indicate whether or not a template in the working papers\n(account or reconciliation template) is reconciled;\nthis is used quite often and has a direct impact on the progress of the working papers.\nWhen the formula within an unreconciled tag has zero as an outcome (not to be mistaken for empty),\nthe template will be fully reconciled and a green dot will be visible at the template level."
   },
   "unreconciled without indicator tag": {
     "prefix": "unreconciled",
     "body": "{% unreconciled ${1:value} %}",
-    "description": "Unreconciled tags are used to indicate whether or not a template in the working papers\n(account or reconciliation template) is reconciled;\nthis is used quite often and has a direct impact on the progress of the working papers.\nWhen the formula within an unreconciled tag has zero as an outcome (not to be mistaken for empty),\nthe template will be fully reconciled and a green dot will be visible at the template level."
+    "description": "Without indicator: Unreconciled tags are used to indicate whether or not a template in the working papers\n(account or reconciliation template) is reconciled;\nthis is used quite often and has a direct impact on the progress of the working papers.\nWhen the formula within an unreconciled tag has zero as an outcome (not to be mistaken for empty),\nthe template will be fully reconciled and a green dot will be visible at the template level."
   },
 
 

@@ -36,7 +36,7 @@
   "infotext inline tag": {
     "prefix": "infotext",
     "body": "{% ic %}{::infotext}${1:content}{:/infotext}{% endic %}",
-    "description": "The Silverfin templating language gives the opportunity to add info text. There are 3 ways to present it: as an inline element, as a block or as a hover element."
+    "description": "Inline: The Silverfin templating language gives the opportunity to add info text. There are 3 ways to present it: as an inline element, as a block or as a hover element."
   },
   "infotext block tag": {
     "prefix": "infotext",
@@ -45,17 +45,17 @@
       "${1:content}",
       "{:/infotext}{% endic %}"
     ],
-    "description": "The Silverfin templating language gives the opportunity to add info text. There are 3 ways to present it: as an inline element, as a block or as a hover element."
+    "description": "Block: The Silverfin templating language gives the opportunity to add info text. There are 3 ways to present it: as an inline element, as a block or as a hover element."
   },
   "infotext hover tag": {
     "prefix": "infotext",
     "body": "{% ic %}{::infotext as=\"hover\"}${1:content}{:/infotext}{% endic %}",
-    "description": "The Silverfin templating language gives the opportunity to add info text. There are 3 ways to present it: as an inline element, as a block or as a hover element."
+    "description": "Hover: The Silverfin templating language gives the opportunity to add info text. There are 3 ways to present it: as an inline element, as a block or as a hover element."
   },
   "cautiontext inline tag": {
     "prefix": "cautiontext",
     "body": "{% ic %}{::cautiontext}${1:content}{:/cautiontext}{% endic %}",
-    "description": "The Silverfin templating language gives the opportunity to add caution text. There are 3 ways to present it: as an inline element, as a block or as a hover element."
+    "description": "Inline: The Silverfin templating language gives the opportunity to add caution text. There are 3 ways to present it: as an inline element, as a block or as a hover element."
   },
   "cautiontext block tag": {
     "prefix": "cautiontext",
@@ -64,12 +64,12 @@
       "${1:content}",
       "{:/cautiontext}{% endic %}"
     ],
-    "description": "The Silverfin templating language gives the opportunity to add caution text. There are 3 ways to present it: as an inline element, as a block or as a hover element."
+    "description": "Block: The Silverfin templating language gives the opportunity to add caution text. There are 3 ways to present it: as an inline element, as a block or as a hover element."
   },
   "cautiontext hover tag": {
     "prefix": "cautiontext",
     "body": "{% ic %}{::cautiontext as=\"hover\"}${1:content}{:/cautiontext}{% endic %}",
-    "description": "The Silverfin templating language gives the opportunity to add caution text. There are 3 ways to present it: as an inline element, as a block or as a hover element."
+    "description": "Hover: The Silverfin templating language gives the opportunity to add caution text. There are 3 ways to present it: as an inline element, as a block or as a hover element."
   },
 
 
