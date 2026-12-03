@@ -53,15 +53,15 @@
     "description": "All drops under the transaction drop - access via accounts.[account_number].transactions"
   },
 
-  "Starred accounts drop": {
+  "Starred accounts or reconciliations drop": {
     "prefix": "starred",
     "body": "starred",
-    "description": "Return all starred accounts - must use with variable of type accounts"
+    "description": "Return all starred accounts or reconciliations - must use with variable of type accounts or reconciliations"
   },
   "Starred accounts drop (with options)": {
     "prefix": "starred.",
     "body": "starred.${1|bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,first,include_zeros,name,p_and_l_rounding_account,p_and_l_rounding_difference,return_value_in_millions,return_value_in_thousands|}",
-    "description": "All drops under the starred drop"
+    "description": "All drops under the starred accounts drop - use after an accounts collection"
   },
   "Assets accounts drop": {
     "prefix": "assets",
@@ -137,7 +137,7 @@
   "First - account drop (with options)": {
     "prefix": "first.",
     "body": "first.${1|asset?,asset_or_expense,credit_value,custom,debit_value,equity?,expense?,id,income?,liability?,liability_or_income,link,name,mapped_number,number,opening_value,original_name,original_number,results,transactions,value,value_without_adjustments|}",
-    "description": "All drops under the account drop"
+    "description": "All drops under the first account - use after an accounts collection"
   },
   "Accounts drop including zeros": {
     "prefix": "include_zeros",
@@ -184,7 +184,7 @@
 
   "Company drop (with options)": {
     "prefix": "company.",
-    "body": "company.${1|analytical_type_(0..x)_codes,city,company_form,company_type,country,country_code,currency,custom,external_companies,file_code,locales,name,periods_per_year,postalcode,street,vat_identifier|}",
+    "body": "company.${1|analytical_type_(0..x)_codes,city,company_form,company_type,country,country_code,currency,custom,external_companies,file_code,locales,name,periods_per_year,postalcode,registration_number,street|}",
     "description": "Return all drops under the Company drop"
   },
   "Dimension/company set drop": {
@@ -247,10 +247,10 @@
     "body": "street",
     "description": "Return street from company settings (String)"
   },
-  "Company VAT identifier drop": {
-    "prefix": "vat_identifier",
-    "body": "vat_identifier",
-    "description": "Return VAT identifier from company settings (String)"
+  "Company registration number drop": {
+    "prefix": "registration_number",
+    "body": "registration_number",
+    "description": "Return registration number from company settings (String)"
   },
 
 
@@ -273,7 +273,7 @@
   "First - person drop (with options)": {
     "prefix": "first.",
     "body": "first.${1|address_1,address_2,amount_of_shares,amount_of_votes,custom,director,director_end_date,director_start_date,email,external_id,name,persistent_id,shareholder,statutory|}",
-    "description": "All drops under the person drop"
+    "description": "All drops under the first person - use after a people collection"
   },
   "Person (with options)": {
     "prefix": "people.[some_person].",
@@ -443,15 +443,10 @@
     "body": "results.[${1:variable_name}]",
     "description": "Access results from other templates - use format reconciliations.[reconciliation_handle].results.[variable_name]"
   },
-  "Starred reconciliations drop": {
-    "prefix": "starred",
-    "body": "starred",
-    "description": "Return all starred reconciliations - must use with variable of type reconciliations (drop)"
-  },
   "Starred reconciliations drop (with options)": {
     "prefix": "starred.",
     "body": "starred.${1|[handle],count|}",
-    "description": "All drops under the Starred Reconciliation drop"
+    "description": "All drops under the starred reconciliations drop - use after a reconciliations collection"
   },
 
 
