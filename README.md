@@ -482,6 +482,10 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add the assign attribute to assign input value to a variable</td>
       </tr>
       <tr>
+        <td><code>&emsp;assign_option:</code></td>
+        <td>Add the assign_option attribute to a select input to assign the chosen option as presented, instead of its option value, to a variable</td>
+      </tr>
+      <tr>
         <td><code>&emsp;validation:</code></td>
         <td>Add the validation attribute to add an input_validation variable to an input</td>
       </tr>
@@ -797,6 +801,18 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add a <code>signmarker</code> tag</td>
       </tr>
       <tr>
+        <td><code>&emsp;first_name:</code></td>
+        <td>Add the first name of the signer to a signmarker tag</td>
+      </tr>
+      <tr>
+        <td><code>&emsp;last_name:</code></td>
+        <td>Add the last name of the signer to a signmarker tag</td>
+      </tr>
+      <tr>
+        <td><code>&emsp;deadline_date:</code></td>
+        <td>Add the date by which the document must be signed to a signmarker tag</td>
+      </tr>
+      <tr>
         <td colspan="2">&emsp;</td>
       </tr>
       <!-- Push & Pop -->
@@ -928,6 +944,10 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Assign an input_validation variable to an input via the validation attribute</td>
       </tr>
       <tr>
+        <td><code>&emsp;assign_errors:</code></td>
+        <td>Assign the validation warnings of an input to a variable (blank when nothing is wrong)</td>
+      </tr>
+      <tr>
         <td colspan="2">&emsp;</td>
       </tr>
       <!-- External collection attributes -->
@@ -1014,6 +1034,10 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Return an accounts drop that includes <em>all</em> accounts, including those with a zero balance</td>
       </tr>
       <tr>
+        <td><code>accounts.include_zeros_with_details</code></td>
+        <td>Return an accounts drop that also includes zero-balance accounts carrying corrections, attachments or texts</td>
+      </tr>
+      <tr>
         <td><code>accounts.name</code></td>
         <td>Return the name of the first account in this drop</td>
       </tr>
@@ -1063,6 +1087,10 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
           <code>analytical_type_(0..x)_codes</code>
         </td>
         <td>Returns drop with information about dimensions/companies in an analytical/consolidation file</td>
+      </tr>
+      <tr>
+        <td><code>dimension.reference</code></td>
+        <td>Return the name of a dimension/company category, on an item of <code>analytical_type_(0..x)_codes</code></td>
       </tr>
       <tr>
         <td><code>company.city</code></td>
@@ -1121,9 +1149,27 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Return the street from the company settings</td>
       </tr>
       <tr>
+        <td><code>company.vat_number</code></td>
+        <td>Return the VAT number from the company settings, when it differs from the registration number</td>
+      </tr>
+      <tr>
         <td colspan="2">&emsp;</td>
       </tr>
       <!-- Custom drops -->
+      <tr>
+        <td colspan="2"><b>Custom Drops</b></td>
+      </tr>
+      <tr>
+        <td><code>custom.[namespace].[key].updated_at</code></td>
+        <td>Return the time a custom drop was last updated (registered per iteration inside for and fori loops)</td>
+      </tr>
+      <tr>
+        <td><code>custom.[namespace].[key].updated_by.</code></td>
+        <td>Return the name or email of the user that last updated a custom drop (registered per iteration inside for and fori loops)</td>
+      </tr>
+      <tr>
+        <td colspan="2">&emsp;</td>
+      </tr>
       <!-- People drops -->
       <tr>
         <td colspan="2"><b>People Drops</b></td>
@@ -1325,8 +1371,12 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         </td>
       </tr>
       <tr>
+        <td><code>reconciliations.[reconciliation_handle].results.result_name</code></td>
+        <td>Access a result from another template by its name, e.g., <code>reconciliations.[handle].results.revenue_value</code></td>
+      </tr>
+      <tr>
         <td><code>reconciliations.[reconciliation_handle].results.[variable_name]</code></td>
-        <td>Access results from other templates using the specific reconciliation handle and variable name, e.g., <code>reconciliations.[handle].results.[variable_name]</code></td>
+        <td>Access a result from another template whose name is stored in a variable, e.g., <code>reconciliations.[handle].results.[variable_name]</code></td>
       </tr>
       <tr>
         <td><code>reconciliations.star</code></td>
@@ -1366,6 +1416,16 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
       <tr>
         <td><code>user.email</code></td>
         <td>Return email address of the current Silverfin user</td>
+      </tr>
+      <tr>
+        <td colspan="2">&emsp;</td>
+      </tr>
+      <tr>
+        <td colspan="2"><b>Firm Drops</b></td>
+      </tr>
+      <tr>
+        <td><code>firm.name</code></td>
+        <td>Return the name of the firm</td>
       </tr>
       <tr>
         <td colspan="2">&emsp;</td>
