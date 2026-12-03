@@ -82,3 +82,52 @@ between families.
 "input_validation min": { "prefix": "min", "body": "min:${1:value}" }  // validation attribute
 "MIN function":         { "prefix": "MIN", "body": "MIN(${1:value})" }  // filter — uppercase, no lowercase alias
 ```
+
+## One format for every snippet
+
+Follow the layout of VS Code's own snippet documentation:
+
+- `description` is always one string. Never an array, and never left out. For a
+  line break in the picker, use `\n` inside the string.
+- `body` is one string for a one-line snippet, and an array of lines for a
+  multi-line one. Never a one-element array.
+
+```jsonc
+// ✅ one-line snippet: body and description are strings
+"end if tag": {
+  "prefix": "endif",
+  "body": "{% endif %}",
+  "description": "Close the {% if %} block"
+}
+
+// ✅ multi-line snippet: body is an array of lines
+"if tag": {
+  "prefix": "if",
+  "body": ["{% if ${1:var} %}", "\t${2:content}", "{% endif %}"],
+  "description": "The if statement checks whether a condition is true or false."
+}
+
+// ❌ description as an array, body as a one-element array
+"end if tag": { "prefix": "endif", "body": ["{% endif %}"], "description": ["Close the if tag"] }
+```
+
+## Closing tags get a description too
+
+Every closing-tag snippet (`endif`, `endfor`, …) says which block it closes, in
+the form `Close the {% <tag> %} block` (or `loop` for `for` and `fori`).
+
+## Register every snippet file
+
+VS Code only loads a snippet file that is listed in `contributes.snippets` in
+`package.json`. When you add a file to this folder, add its entry in the same PR:
+
+```jsonc
+"contributes": {
+  "snippets": [
+    { "language": "liquid", "path": "./snippets/liquid-template-snippets-tag.json" }
+  ]
+}
+```
+
+A file left out of that list fails silently: no error, the snippets just never
+appear. That is how the liquid test snippets went unnoticed for two years (#102).
