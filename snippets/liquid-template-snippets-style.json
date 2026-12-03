@@ -24,22 +24,22 @@
     "description": "An indentation or indent is a technique that is used to appoint paragraphs or other logical blocks in the code."
   },
   "font size tag": {
-    "prefix": "fontsize",
+    "prefix": "font",
     "body": "{::font size=\"${1:xxs/xs/s/m/l/xl}\"}${2:content}{:/font}",
     "description": "The font tag in combination with the size attribute makes it possible to adjust the size of your text. The size attribute has five possible values: xxs, xs, s, m, l and xl."
   },
   "font color tag": {
-    "prefix": "fontcolor",
+    "prefix": "font",
     "body": "<font color=\"${1:FFFFFF}\">${2:content}</font>",
     "description": "Colors should be avoided in general apart from its use on the disabled titles where light grey can be applied (Hexadecimal code = “CCCCCC”)"
   },
   "infotext inline tag": {
-    "prefix": "infotextinline",
+    "prefix": "infotext",
     "body": "{% ic %}{::infotext}${1:content}{:/infotext}{% endic %}",
     "description": "The Silverfin templating language gives the opportunity to add info text. There are 3 ways to present it: as an inline element, as a block or as a hover element."
   },
   "infotext block tag": {
-    "prefix": "infotextblock",
+    "prefix": "infotext",
     "body": [
       "{% ic %}{::infotext}",
       "${1:content}",
@@ -48,17 +48,17 @@
     "description": "The Silverfin templating language gives the opportunity to add info text. There are 3 ways to present it: as an inline element, as a block or as a hover element."
   },
   "infotext hover tag": {
-    "prefix": "infotexthover",
+    "prefix": "infotext",
     "body": "{% ic %}{::infotext as=\"hover\"}${1:content}{:/infotext}{% endic %}",
     "description": "The Silverfin templating language gives the opportunity to add info text. There are 3 ways to present it: as an inline element, as a block or as a hover element."
   },
   "cautiontext inline tag": {
-    "prefix": "cautiontextinline",
+    "prefix": "cautiontext",
     "body": "{% ic %}{::cautiontext}${1:content}{:/cautiontext}{% endic %}",
     "description": "The Silverfin templating language gives the opportunity to add caution text. There are 3 ways to present it: as an inline element, as a block or as a hover element."
   },
   "cautiontext block tag": {
-    "prefix": "cautiontextblock",
+    "prefix": "cautiontext",
     "body": [
       "{% ic %}{::cautiontext}",
       "${1:content}",
@@ -67,7 +67,7 @@
     "description": "The Silverfin templating language gives the opportunity to add caution text. There are 3 ways to present it: as an inline element, as a block or as a hover element."
   },
   "cautiontext hover tag": {
-    "prefix": "cautiontexthover",
+    "prefix": "cautiontext",
     "body": "{% ic %}{::cautiontext as=\"hover\"}${1:content}{:/cautiontext}{% endic %}",
     "description": "The Silverfin templating language gives the opportunity to add caution text. There are 3 ways to present it: as an inline element, as a block or as a hover element."
   },
@@ -75,7 +75,7 @@
 
 
   "HTML p-tags": {
-    "prefix": "<p>",
+    "prefix": "p",
     "body": "<p>${1:content}</p>",
     "description": "Add opening and closing <p> tags for paragraph text formatting in HTML"
   },
@@ -160,7 +160,7 @@
   },
 
   "HTML a-tags": {
-    "prefix": ["anchor","a"],
+    "prefix": "a",
     "body": "<a href=\"https://${1:url}\">${2:content}</a>",
     "description": "Add opening and closing <a> tags with href for hyperlink text formatting in HTML"
   }
