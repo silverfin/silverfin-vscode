@@ -59,7 +59,7 @@
   "set translation (BE-standard) tag": {
     "prefix": "t=",
     "body": "{% t= \"t_${1:key}\" default:\"${2:default translation}\" nl:\"${3:NL translation}\" fr:\"${4:FR translation}\" %}",
-    "description": "To make sure that the content of the template is translated\nin different languages, you need to set translation by:\n\n 1. indicating the language to which you would like to translate your text; and\n 2. adding text in that particular language."
+    "description": "BE standard: set a translation with a default plus Dutch (nl) and French (fr) text."
   },
   "get translation tag": {
     "prefix": "t",
