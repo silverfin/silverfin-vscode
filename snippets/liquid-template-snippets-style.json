@@ -10,7 +10,8 @@
   },
   "end stripnewlines tag": {
     "prefix": "endstripnewlines",
-    "body": "{% endstripnewlines %}"
+    "body": "{% endstripnewlines %}",
+    "description": "Close the {% stripnewlines %} block"
   },
   "newline table": {
     "prefix": "newline",
