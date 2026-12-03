@@ -184,7 +184,7 @@
 
   "Company drop (with options)": {
     "prefix": "company.",
-    "body": "company.${1|analytical_type_(0..x)_codes,city,company_form,company_type,country,country_code,currency,custom,external_companies,file_code,locales,name,periods_per_year,postalcode,street,vat_identifier|}",
+    "body": "company.${1|analytical_type_(0..x)_codes,city,company_form,company_type,country,country_code,currency,custom,external_companies,file_code,locales,name,periods_per_year,postalcode,registration_number,street|}",
     "description": "Return all drops under the Company drop"
   },
   "Dimension/company set drop": {
@@ -247,10 +247,10 @@
     "body": "street",
     "description": "Return street from company settings (String)"
   },
-  "Company VAT identifier drop": {
-    "prefix": "vat_identifier",
-    "body": "vat_identifier",
-    "description": "Return VAT identifier from company settings (String)"
+  "Company registration number drop": {
+    "prefix": "registration_number",
+    "body": "registration_number",
+    "description": "Return registration number from company settings (String)"
   },
 
 
