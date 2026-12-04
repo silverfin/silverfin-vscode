@@ -365,7 +365,7 @@
   },
   "string_value drop": {
     "prefix": "string_value",
-    "body": ".string_value",
+    "body": "string_value",
     "description": "Convert variable or drop to a String value"
   },
   "url_encode": {

@@ -30,7 +30,7 @@
     "description": "Return (sum) value of the drop or collection (Number)"
   },
   "Custom drop": {
-    "prefix": "custom",
+    "prefix": "custom.",
     "body": "custom.${1:namespace}.${2:key}",
     "description": "Return custom drops with placeholder namespace and key"
   },
@@ -459,12 +459,12 @@
     "description": "All drops under the Reconciliations drop"
   },
   "Results drop": {
-    "prefix": "results",
+    "prefix": "results.",
     "body": "results.${1:result_name}",
     "description": "Access a result from another template by its name - e.g. period.reconciliations.handle.results.result_name"
   },
   "Results drop (dynamic name)": {
-    "prefix": "results",
+    "prefix": "results.",
     "body": "results.[${1:variable_name}]",
     "description": "Access a result whose name is stored in a variable - e.g. period.reconciliations.handle.results.[variable_name]"
   },
@@ -482,7 +482,7 @@
     "description": "Return collection of Reports for the period - must use with variable of type period (drop)"
   },
   "Report drop": {
-    "prefix": "reports",
+    "prefix": "reports.",
     "body": "reports.[${1:report_handle}]",
     "description": "Return specific report for the period - must use with variable of type period (drop)"
   },

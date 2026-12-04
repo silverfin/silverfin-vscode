@@ -120,22 +120,22 @@
   },
   "document attribute": {
     "prefix": "document",
-    "body": ".document",
+    "body": "document",
     "description": "Render name of the (first) attached documents of a relevant custom value"
   },
   "documents attribute": {
     "prefix": "documents",
-    "body": ".documents",
+    "body": "documents",
     "description": "Render names of all attached documents of a relevant custom value"
   },
   "document name": {
     "prefix": "file_name",
-    "body": ".file_name",
+    "body": "file_name",
     "description": "Render document name of a relevant custom value"
   },
   "docment link": {
     "prefix": "link",
-    "body": ".link",
+    "body": "link",
     "description": "Render link to a document preview of a relevant custom value"
   },
   "as select attribute": {

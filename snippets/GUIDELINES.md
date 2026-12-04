@@ -49,15 +49,20 @@ the literal Liquid text is found by typing any part of it.
 1. A trigger is the Liquid text you would type at that point, never an invented
    scheme.
 2. It starts at the keyword: no `{%`, `{{`, `{::`, `<`, `|` or leading dot
-   (`.string_value` → `string_value`). When a snippet wraps its tag in
-   `{% ic %}` or `{% nic %}`, the keyword is the wrapped tag (`infotext`).
+   (`.string_value` → `string_value`). The body starts at the keyword too:
+   you type the dot yourself, as with every drop (`company.` then `name`).
+   A body with a leading dot but a trigger without one inserts it twice
+   (`attachment..document`). When a snippet wraps its tag in `{% ic %}` or
+   `{% nic %}`, the keyword is the wrapped tag (`infotext`).
 3. It stops before the first value you fill in, and before any opening bracket
    or quote, which the editor auto-closes (`ABS(` → `ABS`,
    `accounts.[account_number].` → `accounts.`, `"now"` → `now`,
    `assign [dynamic]` → `assign`). A tag's trigger is the tag name, so a variant
    with attributes shares it (`{% newpage section_break:true %}` → `newpage`).
    A pre-filled value counts as a value (`invert:true` → `invert:`).
-4. It ends with a dot only when the snippet opens an option list (`company.`).
+4. It ends with a dot only when the dot is typed right before an option list
+   or a value (`company.`, `custom.`, `results.`). Without that dot, the
+   snippet is no longer offered once you have typed `custom.`.
 5. Its case matches the inserted code: lowercase, except Silverfin's uppercase
    functions `MIN`, `MAX`, `INT`, `ABS` (`Split` → `split:`).
 6. A full path with no value in it stays whole
