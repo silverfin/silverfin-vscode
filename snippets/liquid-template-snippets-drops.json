@@ -39,7 +39,7 @@
 
   "Accounts drop (with options)": {
     "prefix": "accounts.",
-    "body": "accounts.${1|assets,bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,equity,expenses,first,include_zeros,include_zeros_with_details,income,liabilities,name,p_and_l_rounding_account,p_and_l_rounding_difference,revenues,return_value_in_millions,return_value_in_thousands,starred|}",
+    "body": "accounts.${1|assets,bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,equity,expenses,first,include_zeros,include_zeros_with_details,income,liabilities,name,p_and_l_rounding_account,p_and_l_rounding_difference,revenues,return_values_in_millions,return_values_in_thousands,starred|}",
     "description": "All drops under the accounts drop"
   },
   "Account drop (with options)": { 
@@ -60,7 +60,7 @@
   },
   "Starred accounts drop (with options)": {
     "prefix": "starred.",
-    "body": "starred.${1|bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,first,include_zeros,include_zeros_with_details,name,p_and_l_rounding_account,p_and_l_rounding_difference,return_value_in_millions,return_value_in_thousands|}",
+    "body": "starred.${1|bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,first,include_zeros,include_zeros_with_details,name,p_and_l_rounding_account,p_and_l_rounding_difference,return_values_in_millions,return_values_in_thousands|}",
     "description": "All drops under the starred accounts drop - use after an accounts collection"
   },
   "Assets accounts drop": {
@@ -70,7 +70,7 @@
   },
   "Assets accounts drop (with options)": {
     "prefix": "assets.",
-    "body": "assets.${1|bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,first,include_zeros,include_zeros_with_details,name,p_and_l_rounding_account,p_and_l_rounding_difference,return_value_in_millions,return_value_in_thousands|}",
+    "body": "assets.${1|bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,first,include_zeros,include_zeros_with_details,name,p_and_l_rounding_account,p_and_l_rounding_difference,return_values_in_millions,return_values_in_thousands|}",
     "description": "All drops under the assets drop"
   },
   "Liabilities accounts drop": {
@@ -80,7 +80,7 @@
   },
   "Liabilities accounts drop (with options)": {
     "prefix": "liabilities.",
-    "body": "liabilities.${1|bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,first,include_zeros,include_zeros_with_details,name,p_and_l_rounding_account,p_and_l_rounding_difference,return_value_in_millions,return_value_in_thousands|}",
+    "body": "liabilities.${1|bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,first,include_zeros,include_zeros_with_details,name,p_and_l_rounding_account,p_and_l_rounding_difference,return_values_in_millions,return_values_in_thousands|}",
     "description": "All drops under the liabilities drop"
   },
   "Revenue accounts drop": {
@@ -90,7 +90,7 @@
   },
   "Revenue accounts drop (with options)": {
     "prefix": "revenues.",
-    "body": "revenues.${1|bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,first,include_zeros,include_zeros_with_details,name,p_and_l_rounding_account,p_and_l_rounding_difference,return_value_in_millions,return_value_in_thousands|}",
+    "body": "revenues.${1|bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,first,include_zeros,include_zeros_with_details,name,p_and_l_rounding_account,p_and_l_rounding_difference,return_values_in_millions,return_values_in_thousands|}",
     "description": "All drops under the revenue drop"
   },
   "Expenses accounts drop": {
@@ -100,7 +100,7 @@
   },
   "Expenses accounts drop (with options)": {
     "prefix": "expenses.",
-    "body": "expenses.${1|bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,first,include_zeros,include_zeros_with_details,name,p_and_l_rounding_account,p_and_l_rounding_difference,return_value_in_millions,return_value_in_thousands|}",
+    "body": "expenses.${1|bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,first,include_zeros,include_zeros_with_details,name,p_and_l_rounding_account,p_and_l_rounding_difference,return_values_in_millions,return_values_in_thousands|}",
     "description": "All drops under the expenses drop"
   },
   "Income accounts drop": {
@@ -110,7 +110,7 @@
   },
   "Income accounts drop (with options)": {
     "prefix": "income.",
-    "body": "income.${1|bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,first,include_zeros,include_zeros_with_details,name,p_and_l_rounding_account,p_and_l_rounding_difference,return_value_in_millions,return_value_in_thousands|}",
+    "body": "income.${1|bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,first,include_zeros,include_zeros_with_details,name,p_and_l_rounding_account,p_and_l_rounding_difference,return_values_in_millions,return_values_in_thousands|}",
     "description": "All drops under the income drop"
   },
   "Equity accounts drop": {
@@ -120,7 +120,7 @@
   },
   "Equity accounts drop (with options)": {
     "prefix": "equity.",
-    "body": "equity.${1|bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,first,include_zeros,include_zeros_with_details,name,p_and_l_rounding_account,p_and_l_rounding_difference,return_value_in_millions,return_value_in_thousands|}",
+    "body": "equity.${1|bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,first,include_zeros,include_zeros_with_details,name,p_and_l_rounding_account,p_and_l_rounding_difference,return_values_in_millions,return_values_in_thousands|}",
     "description": "All drops for the equity drop"
   },
 
@@ -146,7 +146,7 @@
   },
   "Accounts drop including zeros (with options)": {
     "prefix": "include_zeros.",
-    "body": "include_zeros.${1|assets,bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,equity,expenses,first,income,liabilities,name,p_and_l_rounding_account,p_and_l_rounding_difference,revenues,return_value_in_millions,return_value_in_thousands,starred|}",
+    "body": "include_zeros.${1|assets,bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,equity,expenses,first,income,liabilities,name,p_and_l_rounding_account,p_and_l_rounding_difference,revenues,return_values_in_millions,return_values_in_thousands,starred|}",
     "description": "All drops for the equity drop"
   },
   "Accounts drop including zeros with details": {
@@ -156,7 +156,7 @@
   },
   "Accounts drop including zeros with details (with options)": {
     "prefix": "include_zeros_with_details.",
-    "body": "include_zeros_with_details.${1|assets,bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,equity,expenses,first,income,liabilities,name,p_and_l_rounding_account,p_and_l_rounding_difference,revenues,return_value_in_millions,return_value_in_thousands,starred|}",
+    "body": "include_zeros_with_details.${1|assets,bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,equity,expenses,first,income,liabilities,name,p_and_l_rounding_account,p_and_l_rounding_difference,revenues,return_values_in_millions,return_values_in_thousands,starred|}",
     "description": "All drops under the include_zeros_with_details drop"
   },
   "Pnl rounding difference drop": {
