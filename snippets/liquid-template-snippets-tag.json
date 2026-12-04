@@ -214,6 +214,11 @@
     "body": "assign:${1:variable}",
     "description": "Optional attribute: Use to assign input value to a variable."
   },
+  "assign_option attribute": {
+    "prefix": "assign_option:",
+    "body": "assign_option:${1:variable}",
+    "description": "Optional attribute for a select input: assign the chosen option as presented, instead of its option value, to a variable."
+  },
 
 
 
@@ -604,7 +609,22 @@
   "signmarker tag": {
     "prefix": "signmarker",
     "body": "{% signmarker ${1:parameters} %}",
-    "description": "Use to markup where template can be digitally signed (using 3rd party software).\n\nFirst add \"signmarker\" tag in code, close to where the actual signature would be located.\nExternal provider will use these tags to add digital signatures.\n\nParameters:\nname\nemail\nphone\nrole\non_behalf_of\n"
+    "description": "Use to markup where template can be digitally signed (using 3rd party software).\n\nFirst add \"signmarker\" tag in code, close to where the actual signature would be located.\nExternal provider will use these tags to add digital signatures.\n\nParameters:\nname\nfirst_name\nlast_name\nemail\nphone\nrole\non_behalf_of\naction\ndeadline_date\n"
+  },
+  "signmarker first_name attribute": {
+    "prefix": "first_name:",
+    "body": "first_name:\"${1:first name}\"",
+    "description": "Optional signmarker attribute: first name of the signer."
+  },
+  "signmarker last_name attribute": {
+    "prefix": "last_name:",
+    "body": "last_name:\"${1:last name}\"",
+    "description": "Optional signmarker attribute: last name of the signer."
+  },
+  "signmarker deadline_date attribute": {
+    "prefix": "deadline_date:",
+    "body": "deadline_date:\"${1:YYYY-MM-DD}\"",
+    "description": "Optional signmarker attribute: date by which the document must be signed."
   },
 
 
@@ -735,6 +755,11 @@
     "prefix": "validation:",
     "body": "validation:${1:validation_name}",
     "description": "After defining an input_validation variable, the validation attribute can be assigned to inputs.\n\nIn doing so the end user will be made aware of incorrect data inputs as well as making the template unreconciled in these cases."
+  },
+  "assign_errors attribute": {
+    "prefix": "assign_errors:",
+    "body": "assign_errors:${1:variable}",
+    "description": "Optional input attribute: assign the validation warnings of the input (from validation and required) to a variable. Blank when nothing is wrong."
   },
 
 
