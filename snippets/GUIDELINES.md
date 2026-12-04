@@ -13,8 +13,8 @@ attributes or type selectors.
 ```jsonc
 // ✅ base tag + atomic attributes the user mixes and matches
 "input_validation":     { "prefix": "input_validation", "body": "{% input_validation \"${1:name}\" %}" },
-"input_validation min": { "prefix": "min", "body": "min:${1:value}" },
-"input_validation max": { "prefix": "max", "body": "max:${1:value}" },
+"input_validation min": { "prefix": "min:", "body": "min:${1:value}" },
+"input_validation max": { "prefix": "max:", "body": "max:${1:value}" },
 
 // ❌ one composite snippet per variant
 "input_validation numeric": { "prefix": "input_validation numeric", "body": "{% input_validation \"${1:name}\" min:${2:x} max:${3:y} %}" }
@@ -24,20 +24,54 @@ Bundle only attributes that are required together — e.g. a regex `pattern`
 always needs a `validation_text`:
 
 ```jsonc
-"input_validation pattern": { "prefix": "pattern", "body": "pattern:\"${1:^regex$}\" validation_text:\"${2:message}\"" }
+"input_validation pattern": { "prefix": "pattern:", "body": "pattern:\"${1:^regex$}\" validation_text:\"${2:message}\"" }
 ```
 
 ## Key vs. prefix
 
 The snippet **key** is only a display name; the **`prefix`** is what the user
 types. Give related snippets a shared key prefix so they group together in the
-picker, but keep the trigger bare. Start each snippet's tabstops at `${1}`.
+picker, but keep the trigger to what you would type (see the naming rule
+below). Start each snippet's tabstops at `${1}`.
 
 ```jsonc
 //  key — groups in the picker      prefix — what you type
-"input_validation min": { "prefix": "min", "body": "min:${1:value}" }
-"input_validation max": { "prefix": "max", "body": "max:${1:value}" }
+"input_validation min": { "prefix": "min:", "body": "min:${1:value}" }
+"input_validation max": { "prefix": "max:", "body": "max:${1:value}" }
 ```
+
+## Naming rule for triggers
+
+Every `prefix` follows one rule. VS Code prescribes no naming convention: it
+matches what you type against the trigger as a substring, so a trigger that is
+the literal Liquid text is found by typing any part of it.
+
+1. A trigger is the Liquid text you would type at that point, never an invented
+   scheme.
+2. It starts at the keyword: no `{%`, `{{`, `{::`, `<`, `|` or leading dot
+   (`.string_value` → `string_value`). The body starts at the keyword too:
+   you type the dot yourself, as with every drop (`company.` then `name`).
+   A body with a leading dot but a trigger without one inserts it twice
+   (`attachment..document`). When a snippet wraps its tag in `{% ic %}` or
+   `{% nic %}`, the keyword is the wrapped tag (`infotext`).
+3. It stops before the first value you fill in, and before any opening bracket
+   or quote, which the editor auto-closes (`ABS(` → `ABS`,
+   `accounts.[account_number].` → `accounts.`, `"now"` → `now`,
+   `assign [dynamic]` → `assign`). A tag's trigger is the tag name, so a variant
+   with attributes shares it (`{% newpage section_break:true %}` → `newpage`).
+   A pre-filled value counts as a value (`invert:true` → `invert:`).
+4. It ends with a dot only when the dot is typed right before an option list
+   or a value (`company.`, `custom.`, `results.`). Without that dot, the
+   snippet is no longer offered once you have typed `custom.`.
+5. Its case matches the inserted code: lowercase, except Silverfin's uppercase
+   functions `MIN`, `MAX`, `INT`, `ABS` (`Split` → `split:`).
+6. A full path with no value in it stays whole
+   (`external_companies.period.accounts.`).
+7. Snippets that share a trigger must have distinct picker labels (keys and
+   descriptions). Never merge snippets to avoid a shared trigger: both date
+   formats are `date:`.
+
+One trigger per snippet: no prefix arrays, no aliases for old names.
 
 ## Keep prefixes shallow — only a free variable earns an extra level
 
@@ -55,12 +89,14 @@ so it becomes its **own** snippet instead of being chained onto the path.
 "prefix": "accounts.",
 "body":   "accounts.${1|assets,liabilities,count,first,name|}"
 
-// ✅ one level deeper — allowed because [account_number] is a free variable
-"prefix": "accounts.[account_number].",
+// ✅ one level deeper — allowed because [account_number] is a free variable.
+//    The trigger still stops before the variable (naming rule 3), so it shares
+//    "accounts." with the shallow snippet above; the keys tell them apart.
+"prefix": "accounts.",
 "body":   "accounts.[${1:account_number}].${2|value,name,number,transactions|}"
 
 // ❌ transactions is a keyword, not a free variable — don't chain it onto the path
-"prefix": "accounts.[account_number].transactions."
+"body":   "accounts.[${1:account_number}].transactions.${2|value,date|}"
 
 // ✅ instead give the keyword its own snippet (which may use the free-variable exception itself)
 "prefix": "transactions.",
@@ -78,9 +114,13 @@ When it does, disambiguate through the key name and avoid needless overlap
 between families.
 
 ```jsonc
-// same trigger "min" in two families — distinct keys keep them readable
-"input_validation min": { "prefix": "min", "body": "min:${1:value}" }  // validation attribute
-"MIN function":         { "prefix": "MIN", "body": "MIN(${1:value})" }  // filter — uppercase, no lowercase alias
+// same trigger "date:" for two formats — distinct keys keep them readable
+"Date filter - DD/MM/YYYY format": { "prefix": "date:", "body": "| date:\"%d/%m/%Y\"" }
+"Date filter - YYYY-MM-DD format": { "prefix": "date:", "body": "| date:\"%F\"" }
+
+// different case is a different trigger: no lowercase alias for a function
+"input_validation min": { "prefix": "min:", "body": "min:${1:value}" }  // validation attribute
+"MIN function":         { "prefix": "MIN",  "body": "MIN(${1:value})" }  // uppercase function
 ```
 
 ## One format for every snippet

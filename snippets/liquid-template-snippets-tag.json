@@ -38,7 +38,7 @@
     "description": "Assign tag is used to assign a value to a variable or a dynamic variable.\n\nWhen you assign a value to a variable, you will create a string."
   },
   "assign dynamic tag": {
-    "prefix": "assign [dynamic]",
+    "prefix": "assign",
     "body": "{% assign [${1:variable}] = ${2:content} %}",
     "description": "Assign tag is used to assign a value to a variable that is dynamic.\n\nWhen you assign a value to a variable, you will create a string."
   },
@@ -119,23 +119,23 @@
     "description": "Using file as a value for the as attribute gives the opportunity to upload and\nattachment or annex that can contain multiple files by clicking the paperclip icon.\n\nAlso used as an attribute for \"rollforward\" tags for inputs that contain files"
   },
   "document attribute": {
-    "prefix": ".document",
-    "body": ".document",
+    "prefix": "document",
+    "body": "document",
     "description": "Render name of the (first) attached documents of a relevant custom value"
   },
   "documents attribute": {
-    "prefix": ".documents",
-    "body": ".documents",
+    "prefix": "documents",
+    "body": "documents",
     "description": "Render names of all attached documents of a relevant custom value"
   },
   "document name": {
-    "prefix": ".file_name",
-    "body": ".file_name",
+    "prefix": "file_name",
+    "body": "file_name",
     "description": "Render document name of a relevant custom value"
   },
   "docment link": {
-    "prefix": ".link",
-    "body": ".link",
+    "prefix": "link",
+    "body": "link",
     "description": "Render link to a document preview of a relevant custom value"
   },
   "as select attribute": {
@@ -155,7 +155,7 @@
   },
 
   "precision attribute": {
-    "prefix": "precision",
+    "prefix": "precision:",
     "body": "precision:${1:1}",
     "description": "Defines the amount of decimals stored for percentage values and in currency configuration"
   },
@@ -276,7 +276,7 @@
     "description": "The elsif statement is used in combination with the if statement.\n\nIf the if statement is false, there will be checked if the elsif statement is true."
   },
   "if else tag": {
-    "prefix": "ifelse",
+    "prefix": "if",
     "body": [
       "{% if ${1:var} %}",
       "\t${2:content}",
@@ -416,12 +416,12 @@
     "description": "Causes the loop to continue on the next iteration and skip the current."
   },
   "limit forloop attribute": {
-    "prefix": "limit",
+    "prefix": "limit:",
     "body": "limit:${1:int}",
     "description": "The limit tag allows to exit the for loop at a specific index."
   },
   "offset forloop attribute": {
-    "prefix": "offset",
+    "prefix": "offset:",
     "body": "offset:${1:int}",
     "description": "Offset tag allows to start the for loop at a specific index."
   },
@@ -436,12 +436,12 @@
   "unreconciled tag": {
     "prefix": "unreconciled",
     "body": "{% unreconciled ${1:value} as:indicator unreconciled_text:${2:description} %}",
-    "description": "Unreconciled tags are used to indicate whether or not a template in the working papers\n(account or reconciliation template) is reconciled;\nthis is used quite often and has a direct impact on the progress of the working papers.\nWhen the formula within an unreconciled tag has zero as an outcome (not to be mistaken for empty),\nthe template will be fully reconciled and a green dot will be visible at the template level."
+    "description": "With indicator: Unreconciled tags are used to indicate whether or not a template in the working papers\n(account or reconciliation template) is reconciled;\nthis is used quite often and has a direct impact on the progress of the working papers.\nWhen the formula within an unreconciled tag has zero as an outcome (not to be mistaken for empty),\nthe template will be fully reconciled and a green dot will be visible at the template level."
   },
   "unreconciled without indicator tag": {
-    "prefix": "unreconciled-withoutindicator",
+    "prefix": "unreconciled",
     "body": "{% unreconciled ${1:value} %}",
-    "description": "Unreconciled tags are used to indicate whether or not a template in the working papers\n(account or reconciliation template) is reconciled;\nthis is used quite often and has a direct impact on the progress of the working papers.\nWhen the formula within an unreconciled tag has zero as an outcome (not to be mistaken for empty),\nthe template will be fully reconciled and a green dot will be visible at the template level."
+    "description": "Without indicator: Unreconciled tags are used to indicate whether or not a template in the working papers\n(account or reconciliation template) is reconciled;\nthis is used quite often and has a direct impact on the progress of the working papers.\nWhen the formula within an unreconciled tag has zero as an outcome (not to be mistaken for empty),\nthe template will be fully reconciled and a green dot will be visible at the template level."
   },
 
 
@@ -550,7 +550,7 @@
     "description": "Create button to automatically make an adjustment, filled with values taken from Liquid logic."
   },
   "adjustment button tag with purpose": {
-    "prefix": "adjustmentbuttonwithpurpose",
+    "prefix": "adjustmentbutton",
     "body": [
       "{% adjustmentbutton text:\"${1:text}\" category:\"${2:text}\" purpose:\"${3:text}\" %}",
       "\t${4:content}",
@@ -569,7 +569,7 @@
     "description": "Define transaction inside Adjustment Button."
   },
   "adjustment transaction with analytical dimension": {
-    "prefix": "adjustmenttransaction-analytical",
+    "prefix": "adjustmenttransaction",
     "body": "{% adjustmenttransaction account_number:${1:number} description:\"${2:text}\" value:${3:value} analytical_dimension_1_id:${4:dimension.code} %}",
     "description": "Define transaction inside Adjustment Button with analytical dimension.\n\nUse analytical_dimension_1_id to specify an analytical dimension or consolidation file."
   },
@@ -689,7 +689,7 @@
     "description": "Insert a page break or start on a new page in the PDF export."
   },
   "section break attribute": {
-    "prefix": "section_break",
+    "prefix": "newpage",
     "body": "{% newpage section_break:true %}",
     "description": "Use to visualize the split between pages in input mode. Use with newpage tag"
   },
@@ -702,52 +702,52 @@
     "description": "With input_validation you can validate how data is entered."
   },
   "input_validation min": {
-    "prefix": "min",
+    "prefix": "min:",
     "body": "min:${1:value}",
     "description": "Minimum (inclusive) numeric value for an input_validation variable. Also applies to currency and percentage values."
   },
   "input_validation max": {
-    "prefix": "max",
+    "prefix": "max:",
     "body": "max:${1:value}",
     "description": "Maximum (inclusive) numeric value for an input_validation variable. Also applies to currency and percentage values."
   },
   "input_validation min_exclusive": {
-    "prefix": "min_exclusive",
+    "prefix": "min_exclusive:",
     "body": "min_exclusive:${1:0}",
     "description": "Value must be strictly greater than this (exclusive lower bound).\n\nmin_exclusive:0 means the value must be greater than 0 (not equal to)."
   },
   "input_validation max_exclusive": {
-    "prefix": "max_exclusive",
+    "prefix": "max_exclusive:",
     "body": "max_exclusive:${1:100}",
     "description": "Value must be strictly less than this (exclusive upper bound)."
   },
   "input_validation start_date": {
-    "prefix": "start_date",
+    "prefix": "start_date:",
     "body": "start_date:\"${1:YYYY-MM-DD}\"",
     "description": "Earliest allowed date for an input_validation variable."
   },
   "input_validation end_date": {
-    "prefix": "end_date",
+    "prefix": "end_date:",
     "body": "end_date:\"${1:YYYY-MM-DD}\"",
     "description": "Latest allowed date for an input_validation variable."
   },
   "input_validation min_length": {
-    "prefix": "min_length",
+    "prefix": "min_length:",
     "body": "min_length:${1:1}",
     "description": "Minimum string length for an input_validation variable."
   },
   "input_validation max_length": {
-    "prefix": "max_length",
+    "prefix": "max_length:",
     "body": "max_length:${1:100}",
     "description": "Maximum string length for an input_validation variable."
   },
   "input_validation pattern": {
-    "prefix": "pattern",
+    "prefix": "pattern:",
     "body": "pattern:\"${1:^regex$}\" validation_text:\"${2:Custom error message}\"",
     "description": "Validate a string input against a regex pattern.\n\nThe pattern attribute is mandatory; validation_text is required to provide the custom error message shown when validation fails."
   },
   "input_validation pattern_flags": {
-    "prefix": "pattern_flags",
+    "prefix": "pattern_flags:",
     "body": "pattern_flags:\"${1:i}\"",
     "description": "Optional regex modifiers for the pattern, e.g. 'i' for case-insensitive.\n\nUse alongside the pattern attribute."
   },
@@ -775,7 +775,7 @@
     "description": "External company collections are used to assign the companies selected in the input to a variable name that is defined in the companies_var."
   },
   "external company single selection attribute": {
-    "prefix": "single_selection:true",
+    "prefix": "single_selection:",
     "body": "single_selection:true",
     "description": "This attribute limits the amount of companies that can be selected in the external_company_collection to one."
   }

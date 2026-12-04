@@ -61,12 +61,12 @@
 
 
   "HTML class": {
-    "prefix": "class",
+    "prefix": "class=",
     "body": "class=\"${1:class-name}\"",
     "description": "Add class attribute to HTML elements"
   },
   "colspan": {
-    "prefix": "colspan",
+    "prefix": "colspan=",
     "body": "colspan=\"${1:number-of-columns}\"",
     "description": "Add colspan attribute to an <td>/<th> element"
   },

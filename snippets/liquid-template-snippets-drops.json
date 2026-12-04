@@ -43,7 +43,7 @@
     "description": "All drops under the accounts drop"
   },
   "Account drop (with options)": { 
-    "prefix": "accounts.[account_number].",
+    "prefix": "accounts.",
     "body": "accounts.[${1:account_number}].${2|asset?,asset_or_expense,credit_value,custom,debit_value,equity?,expense?,id,income?,liability?,liability_or_income,link,name,mapped_number,number,opening_value,original_name,original_number,results,transactions,value,value_without_adjustments|}",
     "description": "All drops under the account drop - access a single account via period.accounts.[account_number]"
   },
@@ -198,7 +198,7 @@
     "description": "Return all drops under the Company drop"
   },
   "Dimension/company set drop": {
-    "prefix": "analytical_type_(0..x)_codes",
+    "prefix": "analytical_type_",
     "body": "analytical_type_(0..x)_codes",
     "description": "Returns drop of dimensions/companies in an analytical/consolidation file (drop)"
   },
@@ -296,7 +296,7 @@
     "description": "All drops under the first person - use after a people collection"
   },
   "Person (with options)": {
-    "prefix": "people.[some_person].",
+    "prefix": "people.",
     "body": "people.[${1:some_person}].${2|address_1,address_2,amount_of_shares,amount_of_votes,custom,director,director_end_date,director_start_date,email,external_id,name,persistent_id,shareholder,statutory|}",
     "description": "All drops under the person drop - access via period.people.[some_person] or people.first"
   },
@@ -418,7 +418,7 @@
 
 
   "Adjustment drop (with options)": {
-    "prefix": "adjustments.[adjustment_number].",
+    "prefix": "adjustments.",
     "body": "adjustments.[${1:adjustment_number}].${2|name,number,period,tags,purpose,external?,internal?,from_reverse?,from_forward?,from_copy?,forward_account,transactions|}",
     "description": "All drops under the adjustment drop - access via period.adjustments.[adjustment_number]"
   },
@@ -449,7 +449,7 @@
     "description": "Return all reconciliations in the period - must use with variable of type period (drop)"
   },
   "Reconciliation drop (with options)": {
-    "prefix": "reconciliations.[reconciliation_handle].",
+    "prefix": "reconciliations.",
     "body": "reconciliations.[${1:reconciliation_handle}].${2|handle,hidden?,name,number,results,starred?,exists?|}",
     "description": "All drops under the reconciliation drop - access via period.reconciliations.[handle]. Always check .exists? before accessing other properties"
   },
@@ -482,12 +482,12 @@
     "description": "Return collection of Reports for the period - must use with variable of type period (drop)"
   },
   "Report drop": {
-    "prefix": "reports.[report_handle]",
+    "prefix": "reports.",
     "body": "reports.[${1:report_handle}]",
     "description": "Return specific report for the period - must use with variable of type period (drop)"
   },
   "Report drop (with options)": {
-    "prefix": "reports.[report_handle].",
+    "prefix": "reports.",
     "body": "reports.[${1:report_handle}].${2|name,results|}",
     "description": "All drops under the report drop - access via period.reports.[report_handle]"
   },
@@ -528,12 +528,12 @@
     "description": "All drops under the External companies period drop"
   },
   "External companies accounts drop": {
-    "prefix": "external_companies.period.accounts",
+    "prefix": "external_companies.period.accounts.",
     "body": "external_companies.period.accounts.${1|[account_number].,name,return_values_in_millions,return_values_in_ones,return_values_in_thousands,value|}",
     "description": "All drops under the External companies period accounts drop"
   },
   "External companies reconciliations drop": {
-    "prefix": "external_companies.period.reconciliations",
+    "prefix": "external_companies.period.reconciliations.",
     "body": "external_companies.period.reconciliations.${1|[reconciliation_handle].,count,starred|}",
     "description": "All drops under the External companies period reconciliations drop"
   },
@@ -551,12 +551,12 @@
     "description": "All drops under the consolidated companies period drop"
   },
   "Consolidated companies period accounts drop": {
-    "prefix": "consolidated_companies.period.accounts",
+    "prefix": "consolidated_companies.period.accounts.",
     "body": "consolidated_companies.period.accounts.${1|[account_number].,name,return_values_in_millions,return_values_in_ones,return_values_in_thousands,value|}",
     "description": "All drops under the consolidated companies period accounts drop"
   },
   "Consolidated companies period adjustments drop": {
-    "prefix": "consolidated_companies.period.adjustments",
+    "prefix": "consolidated_companies.period.adjustments.",
     "body": "consolidated_companies.period.adjustments.${1|[adjustment_number].,count,external,first,internal|}",
     "description": "All drops under the consolidated companies period adjustments drop"
   },
