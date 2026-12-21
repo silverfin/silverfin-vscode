@@ -59,7 +59,8 @@ the literal Liquid text is found by typing any part of it.
    `accounts.[account_number].` → `accounts.`, `"now"` → `now`,
    `assign [dynamic]` → `assign`). A tag's trigger is the tag name, so a variant
    with attributes shares it (`{% newpage section_break:true %}` → `newpage`).
-   A pre-filled value counts as a value (`invert:true` → `invert:`).
+   A pre-filled value counts as a value (`invert:true` → `invert:`), except
+   the type after `as:`, which is part of the keyword (`as:currency`).
 4. It ends with a dot only when the dot is typed right before an option list
    or a value (`company.`, `custom.`, `results.`). Without that dot, the
    snippet is no longer offered once you have typed `custom.`.
