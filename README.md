@@ -1390,7 +1390,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Access a result from another template whose name is stored in a variable, e.g., <code>reconciliations.[handle].results.[variable_name]</code></td>
       </tr>
       <tr>
-        <td><code>reconciliations.star</code></td>
+        <td><code>reconciliations.starred</code></td>
         <td>Return reconciliations drop of all starred reconciliations</td>
       </tr>
       <tr>

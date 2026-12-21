@@ -465,7 +465,7 @@
   },
   "Reconciliations drop (with options)": {
     "prefix": "reconciliations.",
-    "body": "reconciliations.${1|[reconciliation_handle],count,star|}",
+    "body": "reconciliations.${1|[reconciliation_handle],count,starred|}",
     "description": "All drops under the Reconciliations drop"
   },
   "Results drop": {
