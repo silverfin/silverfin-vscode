@@ -1066,6 +1066,13 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
       <tr>
         <td>
           <code>accounts.</code><br>
+          <code>return_values_in_ones</code>
+        </td>
+        <td>Display the value of the individual account drops in the created accounts drop in ones</td>
+      </tr>
+      <tr>
+        <td>
+          <code>accounts.</code><br>
           <code>return_values_in_thousands</code>
         </td>
         <td>Display the value of the individual account drops in the created accounts drop in thousands</td>
