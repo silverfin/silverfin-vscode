@@ -366,7 +366,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add the attribute for a currency input</td>
       </tr>
       <tr>
-        <td><code>&emsp;&emsp;as:currency,invert:true</code></td>
+        <td><code>&emsp;&emsp;as:currency,invert:</code></td>
         <td>Add the attribute for a currency input with inverted value stored in database</td>
       </tr>
       <tr>
@@ -386,7 +386,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add the sub-attribute to define the precision on a percentage input</td>
       </tr>
       <tr>
-        <td><code>&emsp;&emsp;strip_insignificant_zeros</code></td>
+        <td><code>&emsp;&emsp;strip_insignificant_zeros:</code></td>
         <td>Add the sub-attribute to strip the final decimal zeros from a percentage value on an input</td>
       </tr>
       <tr>
@@ -426,15 +426,11 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add the attribute to show names of all attached documents of a relevant custom value</td>
       </tr>
       <tr>
-        <td><code>&emsp;&emsp;[some documents].size</code></td>
-        <td>Count number of files attached of a relevant custom value</td>
-      </tr>
-      <tr>
-        <td><code>&emsp;&emsp;[some document].file_name</code></td>
+        <td><code>&emsp;&emsp;file_name</code></td>
         <td>Render name of relevant document</td>
       </tr>
       <tr>
-        <td><code>&emsp;&emsp;[some document].link</code></td>
+        <td><code>&emsp;&emsp;link</code></td>
         <td>Render link to preview of relevant document</td>
       </tr>
       <tr>
@@ -599,7 +595,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Only add a closing <code>fori</code> loop tag</td>
       </tr>
       <tr>
-        <td><code>&emsp;import_title</code></td>
+        <td><code>&emsp;import_title:</code></td>
         <td>Add import_title attribute to _both_ fori loops and inputs within fori loop when importing reconciliation data to distinguish between different collections</td>
       </tr>
       <tr>
@@ -854,11 +850,11 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Only add closing <code>currencyconfiguration</code> tag</td>
       </tr>
       <tr>
-        <td><code>&emsp;zero_format</code></td>
+        <td><code>&emsp;zero_format:</code></td>
         <td>Add attribute to set format of zeroes to "0" or "-"</td>
       </tr>
       <tr>
-        <td><code>&emsp;negative_format</code></td>
+        <td><code>&emsp;negative_format:</code></td>
         <td>Add attribute to set format of negative numbers to "-xxx" or "(xxx)"</td>
       </tr>
       <tr>
@@ -866,11 +862,11 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add attribute to set number of decimal places</td>
       </tr>
       <tr>
-        <td><code>&emsp;delimiter</code></td>
+        <td><code>&emsp;delimiter:</code></td>
         <td>Add attribute to set style of delimiters to "x,xxx", "x.xxx", "xxxx", or "x xxx"</td>
       </tr>
       <tr>
-        <td><code>&emsp;separator</code></td>
+        <td><code>&emsp;separator:</code></td>
         <td>Add attribute to set style of decimal separator to either "x,xx" or "x.xx"</td>
       </tr>
       <tr>
@@ -955,11 +951,11 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td colspan="2"><b>External collection attributes</b></td>
       </tr>
       <tr>
-        <td><code>external_account_collection</code></td>
+        <td><code>as:external_account_collection</code></td>
         <td>Add the attribute for an external account collection and define the account range</td>
       </tr>
       <tr>
-        <td><code>external_company_collection</code></td>
+        <td><code>as:external_company_collection</code></td>
         <td>Add the attribute for an external company collection which assigns the companies selected in the input to a variable name</td>
       </tr>
       <tr>
@@ -1744,7 +1740,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add filter to convert value to the nearest whole number</td>
       </tr>
       <tr>
-        <td><code>INT (function)</code></td>
+        <td><code>INT</code></td>
         <td>Add function to convert wrapped input to nearest whole number</td>
       </tr>
       <tr>
@@ -1768,11 +1764,11 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add filter to divide value by a number and return the remainder</td>
       </tr>
       <tr>
-        <td><code>MAX (function)</code></td>
+        <td><code>MAX</code></td>
         <td>Add the MAX function to return the largest value of an array of numbers</td>
       </tr>
       <tr>
-        <td><code>MIN (function)</code></td>
+        <td><code>MIN</code></td>
         <td>Add the MIN function to return the smallest value in an array of numbers</td>
       </tr>
       <tr>
@@ -2054,15 +2050,15 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td colspan="2"><i>Color and Styling Classes</i></td>
       </tr>
       <tr>
-        <td><code>usr-border-color-*</code></td>
+        <td><code>usr-border-color-</code></td>
         <td>Add class to set table cell border color in Hex</td>
       </tr>
       <tr>
-        <td><code>usr-background-color-*</code></td>
+        <td><code>usr-background-color-</code></td>
         <td>Add class to set table cell background color in Hex</td>
       </tr>
       <tr>
-        <td><code>usr-indent-*</code></td>
+        <td><code>usr-indent-</code></td>
         <td>Add <code>usr-indent-*</code> class to indent content</td>
       </tr>
       <tr>
