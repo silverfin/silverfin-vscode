@@ -147,7 +147,7 @@
   "Accounts drop including zeros (with options)": {
     "prefix": "include_zeros.",
     "body": "include_zeros.${1|assets,bs_rounding_account,bs_rounding_difference,count,credit_value,debit_value,equity,expenses,first,income,liabilities,name,p_and_l_rounding_account,p_and_l_rounding_difference,revenues,return_values_in_millions,return_values_in_ones,return_values_in_thousands,starred|}",
-    "description": "All drops for the equity drop"
+    "description": "All drops under the include_zeros drop"
   },
   "Accounts drop including zeros with details": {
     "prefix": "include_zeros_with_details",
