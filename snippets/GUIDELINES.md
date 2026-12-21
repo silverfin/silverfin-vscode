@@ -43,8 +43,9 @@ below). Start each snippet's tabstops at `${1}`.
 ## Naming rule for triggers
 
 Every `prefix` follows one rule. VS Code prescribes no naming convention: it
-matches what you type against the trigger as a substring, so a trigger that is
-the literal Liquid text is found by typing any part of it.
+fuzzy-matches what you type, starting at the start of the trigger or of a word
+in it, so a trigger that is the literal Liquid text is found by typing its start
+or the start of any word in it.
 
 1. A trigger is the Liquid text you would type at that point, never an invented
    scheme.
