@@ -1100,6 +1100,10 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Return the name of a dimension/company category, on an item of <code>analytical_type_(0..x)_codes</code></td>
       </tr>
       <tr>
+        <td><code>dimension.code</code></td>
+        <td>Return the unique code of a dimension/company category, to use with the <code>analytical_code</code> filter, on an item of <code>analytical_type_(0..x)_codes</code></td>
+      </tr>
+      <tr>
         <td><code>company.city</code></td>
         <td>Return the city from the company settings</td>
       </tr>

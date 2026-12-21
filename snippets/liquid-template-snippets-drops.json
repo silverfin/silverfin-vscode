@@ -212,6 +212,11 @@
     "body": "reference",
     "description": "Return the name of a dimension/company category - use on an item of analytical_type_(0..x)_codes, e.g. dimension.reference (String)"
   },
+  "Dimension/company code drop": {
+    "prefix": "code",
+    "body": "code",
+    "description": "Return the unique code of a dimension/company category, to use with the analytical_code filter - use on an item of analytical_type_(0..x)_codes, e.g. dimension.code (Integer)"
+  },
   "Company city drop": {
     "prefix": "city",
     "body": "city",
