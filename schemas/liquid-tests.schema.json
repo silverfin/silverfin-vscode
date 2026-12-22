@@ -388,7 +388,9 @@
                 "national_insurance_number": { "type": "string" },
                 "company_form": { "type": "string" },
                 "name": { "type": "string" },
-                "vat_identifier": { "type": "string" }
+                "vat_identifier": { "type": "string" },
+                "registration_number": { "type": "string" },
+                "vat_number": { "type": "string" }
               },
               "if": {
                 "properties": {

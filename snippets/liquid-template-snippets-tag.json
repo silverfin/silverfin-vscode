@@ -1,14 +1,8 @@
 {
   "comment tag": {
     "prefix": "comment",
-    "body": [
-      "{% comment %}${1:your comment}{% endcomment %}"
-    ],
-    "description": [
-      "Comments are an easy way to let other programmers\nknow what you are doing without displaying code on the front end.\n",
-      "You always need an opening and closing comment to\nindicate which block should not be displayed.\n",
-      "Any text within the opening and closing comment blocks\nwill not be in output and any code within the comment blocks will not be executed."
-      ]
+    "body": "{% comment %}${1:your comment}{% endcomment %}",
+    "description": "Comments are an easy way to let other programmers\nknow what you are doing without displaying code on the front end.\n\nYou always need an opening and closing comment to\nindicate which block should not be displayed.\n\nAny text within the opening and closing comment blocks\nwill not be in output and any code within the comment blocks will not be executed."
     },
   "end comment tag": {
     "prefix": "endcomment",
@@ -16,9 +10,7 @@
   },
   "input comment tag": {
     "prefix": "ic",
-    "body": [
-      "{% ic %}${1:content}{% endic %}"
-    ],
+    "body": "{% ic %}${1:content}{% endic %}",
     "description": "Displaying something in input view and not\nin export view, can be done with an input comment."
   },
   "end input comment tag": {
@@ -27,9 +19,7 @@
   },
   "non-input comment tag": {
     "prefix": "nic",
-    "body": [
-      "{% nic %}${1:content}{% endnic %}"
-    ],
+    "body": "{% nic %}${1:content}{% endnic %}",
     "description": "Displaying something in export view and\nnot in input view, can be done with a non input comment."
   },
   "end non-input comment tag": {
@@ -41,33 +31,18 @@
 
   "assign tag": {
     "prefix": "assign",
-    "body": [
-      "{% assign ${1:variable} = ${2:content} %}"
-    ],
-    "description": [
-      "Assign tag is used to assign a value to a variable or a dynamic variable.\n",
-      "When you assign a value to a variable, you will create a string."
-    ]
+    "body": "{% assign ${1:variable} = ${2:content} %}",
+    "description": "Assign tag is used to assign a value to a variable or a dynamic variable.\n\nWhen you assign a value to a variable, you will create a string."
   },
   "assign dynamic tag": {
     "prefix": "assign [dynamic]",
-    "body": [
-      "{% assign [${1:variable}] = ${2:content} %}"
-    ],
-    "description": [
-      "Assign tag is used to assign a value to a variable that is dynamic.\n",
-      "When you assign a value to a variable, you will create a string."
-    ]
+    "body": "{% assign [${1:variable}] = ${2:content} %}",
+    "description": "Assign tag is used to assign a value to a variable that is dynamic.\n\nWhen you assign a value to a variable, you will create a string."
   },
   "capture tag": {
     "prefix": "capture",
-    "body": [
-      "{% capture ${1:variable} %}${2:content}{% endcapture %}"
-    ],
-    "description": [
-      "With this function you capture the string inside of\nthe opening and closing tags and assigns it to a variable.\n",
-      "Variables that you create using capture are stored as strings."
-    ]
+    "body": "{% capture ${1:variable} %}${2:content}{% endcapture %}",
+    "description": "With this function you capture the string inside of\nthe opening and closing tags and assigns it to a variable.\n\nVariables that you create using capture are stored as strings."
   },
   "end capture tag": {
     "prefix": "endcapture",
@@ -78,48 +53,26 @@
 
   "set translation tag": {
     "prefix": "t=",
-    "body": [
-      "{% t= \"t_${1:key}\" default:\"${2:default translation}\" %}"
-    ],
-    "description": [
-      "To make sure that the content of the template is translated\nin different languages, you need to set translation by:\n",
-      " 1. indicating the language to which you would like to translate your text; and",
-      " 2. adding text in that particular language."
-    ]
+    "body": "{% t= \"t_${1:key}\" default:\"${2:default translation}\" %}",
+    "description": "To make sure that the content of the template is translated\nin different languages, you need to set translation by:\n\n 1. indicating the language to which you would like to translate your text; and\n 2. adding text in that particular language."
   },
   "set translation (BE-standard) tag": {
     "prefix": "t=",
-    "body": [
-      "{% t= \"t_${1:key}\" default:\"${2:default translation}\" nl:\"${3:NL translation}\" fr:\"${4:FR translation}\" %}"
-    ],
-    "description": [
-      "To make sure that the content of the template is translated\nin different languages, you need to set translation by:\n",
-      " 1. indicating the language to which you would like to translate your text; and",
-      " 2. adding text in that particular language."
-    ]
+    "body": "{% t= \"t_${1:key}\" default:\"${2:default translation}\" nl:\"${3:NL translation}\" fr:\"${4:FR translation}\" %}",
+    "description": "BE standard: set a translation with a default plus Dutch (nl) and French (fr) text."
   },
   "get translation tag": {
     "prefix": "t",
-    "body": [
-      "{% t \"t_${1:key}\" %}"
-    ],
-    "description": [
-      "To execute the translation, the word/content\nshould be placed in brackets with the letter 't' in front of it."
-    ]
+    "body": "{% t \"t_${1:key}\" %}",
+    "description": "To execute the translation, the word/content\nshould be placed in brackets with the letter 't' in front of it."
   },
 
 
 
   "input tag": {
     "prefix": "input",
-    "body": [
-      "{% input custom.${1:namespace}.${2:key} %}"
-    ],
-    "description": [
-      "We use an input tag to allow users to enter information in\nan input field and to store this information in a custom drop.\n",
-      "Drops can be seen as a \"database\" and are used to access\ndata from Silverfin.\n",
-      "To reference an item in a custom drop, you always need\n\"a namespace\" and \"a key\"."
-    ]
+    "body": "{% input custom.${1:namespace}.${2:key} %}",
+    "description": "We use an input tag to allow users to enter information in\nan input field and to store this information in a custom drop.\n\nDrops can be seen as a \"database\" and are used to access\ndata from Silverfin.\n\nTo reference an item in a custom drop, you always need\n\"a namespace\" and \"a key\"."
   },  
   "as text attribute": {
     "prefix": "as:text",
@@ -159,38 +112,27 @@
   "as file attribute": {
     "prefix": "as:file",
     "body": "as:file",
-    "description": [
-      "Using file as a value for the as attribute gives the opportunity to upload and\nattachment or annex that can contain multiple files by clicking the paperclip icon.\n",
-      "Also used as an attribute for \"rollforward\" tags for inputs that contain files"
-    ]
+    "description": "Using file as a value for the as attribute gives the opportunity to upload and\nattachment or annex that can contain multiple files by clicking the paperclip icon.\n\nAlso used as an attribute for \"rollforward\" tags for inputs that contain files"
   },
   "document attribute": {
     "prefix": ".document",
     "body": ".document",
-    "description": [
-      "Render name of the (first) attached documents of a relevant custom value"
-    ]
+    "description": "Render name of the (first) attached documents of a relevant custom value"
   },
   "documents attribute": {
     "prefix": ".documents",
     "body": ".documents",
-    "description": [
-      "Render names of all attached documents of a relevant custom value"
-    ]
+    "description": "Render names of all attached documents of a relevant custom value"
   },
   "document name": {
     "prefix": ".file_name",
     "body": ".file_name",
-    "description": [
-      "Render document name of a relevant custom value"
-    ]
+    "description": "Render document name of a relevant custom value"
   },
   "docment link": {
     "prefix": ".link",
     "body": ".link",
-    "description": [
-      "Render link to a document preview of a relevant custom value"
-    ]
+    "description": "Render link to a document preview of a relevant custom value"
   },
   "as select attribute": {
     "prefix": "as:select",
@@ -200,22 +142,12 @@
   "as account collection attribute": {
     "prefix": "as:account_collection",
     "body": "as:account_collection range:\"${1:6 4,7 4__7}\"",
-    "description": [
-      "Account collections are used to be able to pick accounts from a certain range of accounts.\n",
-      "\nRanges can be further refined by using comma's and/or double underscores.\n",
-      "The comma's will select individual account ranges.\n",
-      "\"4,7\": This range will return all 4 and 7 accounts.\n",
-      "\nUsing double underscore will select the entire range of accounts.\n",
-      "\"4__7\": This range will return all 4, 5, 6 and 7 accounts."
-    ]
+    "description": "Account collections are used to be able to pick accounts from a certain range of accounts.\n\n\nRanges can be further refined by using comma's and/or double underscores.\n\nThe comma's will select individual account ranges.\n\n\"4,7\": This range will return all 4 and 7 accounts.\n\n\nUsing double underscore will select the entire range of accounts.\n\n\"4__7\": This range will return all 4, 5, 6 and 7 accounts."
   },
   "accounts_var attribute": {
     "prefix": "accounts_var:",
     "body": "accounts_var:${1:variable}",
-    "description": [
-      "Optional attribute for an account_collection input.\n",
-      "Assigns the selected accounts to a variable."
-    ]
+    "description": "Optional attribute for an account_collection input.\n\nAssigns the selected accounts to a variable."
   },
 
   "precision attribute": {
@@ -231,78 +163,52 @@
   "date format attribute": {
     "prefix": "format:",
     "body": "format:\"${1:%d/%m/%Y}\"",
-    "description": [
-      "Customize how the date is displayed inside the input field using the \"format\" attribute.\n",
-      "In the 'Date and Time' section there is a list of useful format types that can be applied."
-    ]
+    "description": "Customize how the date is displayed inside the input field using the \"format\" attribute.\n\nIn the 'Date and Time' section there is a list of useful format types that can be applied."
   },
   "show label attribute": {
     "prefix": "show_label:",
     "body": "show_label:true",
-    "description": [
-      "Add label to file input field.\n",
-      "Display 'Attach' when empty and 'Manage' when contains data."
-    ]
+    "description": "Add label to file input field.\n\nDisplay 'Attach' when empty and 'Manage' when contains data."
   },
   "maximum size attribute": {
     "prefix": "max_size:",
     "body": "max_size:${1:int}",
-    "description": [
-      "Add limit to file input of file size users can attach."
-    ]
+    "description": "Add limit to file input of file size users can attach."
   },
   "select options attribute": {
     "prefix": "options:",
     "body": "options:${1:options variable}",
-    "description": [
-      "The select value needs to be accompanied by the option attribute.\n",
-      "The option attribute contains a list of possible options which are divided by a pipe |."
-    ]
+    "description": "The select value needs to be accompanied by the option attribute.\n\nThe option attribute contains a list of possible options which are divided by a pipe |."
   },
   "select option values attribute": {
     "prefix": "option_values:",
     "body": "option_values:${1:values variable}",
-    "description": [
-      "Optionally the attribute option_values can be added.\n",
-      "The value returned by the variable will in this case\nnot be the options presented but the corresponding option value."
-    ]
+    "description": "Optionally the attribute option_values can be added.\n\nThe value returned by the variable will in this case\nnot be the options presented but the corresponding option value."
   },
   "range attribute": {
     "prefix": "range:",
     "body": "range:\"${1:text}\"",
-    "description": [
-      "Optionally set range of accounts accessible by the accounts collection attribute."
-    ]
+    "description": "Optionally set range of accounts accessible by the accounts collection attribute."
   },
   "placeholder attribute": {
     "prefix": "placeholder:",
     "body": "placeholder:${1:value}",
-    "description": [
-      "When creating an input field, a standard placeholder shown,\nis the last part of your variable name (e.g. the key).\n",
-      "It is possible to change the placeholder with the placeholder attribute."
-    ]
+    "description": "When creating an input field, a standard placeholder shown,\nis the last part of your variable name (e.g. the key).\n\nIt is possible to change the placeholder with the placeholder attribute."
   },
   "required attribute": {
     "prefix": "required:",
     "body": "required:${1:true}",
-    "description": [
-      "The required attribute allows to change the input field\nfrom a regular one to mandatory field.\n",
-      "In other words, by using required attribute you specify\nthat the field must be filled out before submitting the form."
-    ]
+    "description": "The required attribute allows to change the input field\nfrom a regular one to mandatory field.\n\nIn other words, by using required attribute you specify\nthat the field must be filled out before submitting the form."
   },
   "default": {
     "prefix": "default:",
     "body": "default:${1:value}",
-    "description": [
-      "Optional attribute: Use in combination with nearly any input tag type to show a default value."
-    ]
+    "description": "Optional attribute: Use in combination with nearly any input tag type to show a default value."
   },
   "assign:": {
     "prefix": "assign:",
     "body": "assign:${1:variable}",
-    "description": [
-      "Optional attribute: Use to assign input value to a variable."
-    ]
+    "description": "Optional attribute: Use to assign input value to a variable."
   },
 
 
@@ -337,10 +243,7 @@
       "\t${2:content}",
       "{% endif %}"
     ],
-    "description": [
-      "The if statement checks whether a condition is true or false.\n",
-      "If the condition is true, the code within the if statement gets executed."
-    ]
+    "description": "The if statement checks whether a condition is true or false.\n\nIf the condition is true, the code within the if statement gets executed."
   },
   "end if tag": {
     "prefix": "endif",
@@ -352,10 +255,7 @@
       "{% else %}",
       "\t${1:content}"
     ],
-    "description": [
-      "The else statement is used in combination with the if statement.\n",
-      "If the if statement is false, the else part will be executed."
-    ]
+    "description": "The else statement is used in combination with the if statement.\n\nIf the if statement is false, the else part will be executed."
   },
   "elsif tag": {
     "prefix": "elsif",
@@ -363,10 +263,7 @@
       "{% elsif ${1:var} %}",
       "\t${2:content}"
     ],
-    "description": [
-      "The elsif statement is used in combination with the if statement.\n",
-      "If the if statement is false, there will be checked if the elsif statement is true."
-    ]
+    "description": "The elsif statement is used in combination with the if statement.\n\nIf the if statement is false, there will be checked if the elsif statement is true."
   },
   "if else tag": {
     "prefix": "ifelse",
@@ -377,10 +274,7 @@
       "\t${3:content}",
       "{% endif %}"
     ],
-    "description": [
-      "The if statement checks whether a condition is true or false.\n",
-      "If the condition is true, the code within the if statement gets executed, otherwise the code in the else-statement gets executed"
-    ]
+    "description": "The if statement checks whether a condition is true or false.\n\nIf the condition is true, the code within the if statement gets executed, otherwise the code in the else-statement gets executed"
   },
   "ifi tag": {
     "prefix": "ifi",
@@ -389,10 +283,7 @@
       "\t${2:content}",
       "{% endifi %}"
     ],
-    "description": [
-      "An ifi statement can be seen as an if statement\nthat is always true in input view and depends on the condition in export view.\n",
-      "The ifi statement can be combined with the elsif and/or else tags."
-    ]
+    "description": "An ifi statement can be seen as an if statement\nthat is always true in input view and depends on the condition in export view.\n\nThe ifi statement can be combined with the elsif and/or else tags."
   },
   "end ifi tag": {
     "prefix": "endifi",
@@ -405,11 +296,7 @@
       "\t${2:content}",
       "{% endunless %}"
     ],
-    "description": [
-      "Code within unless tag will be executed unless the statement is true.\n",
-      "It is the antagonist of the if statement.\n",
-      "The unless statement can be combined with elsif and/or else tags."
-    ]
+    "description": "Code within unless tag will be executed unless the statement is true.\n\nIt is the antagonist of the if statement.\n\nThe unless statement can be combined with elsif and/or else tags."
   },
   "end unless tag": {
     "prefix": "endunless",
@@ -425,10 +312,7 @@
       "\t${4:content}",
       "{% endcase %}"
     ],
-    "description": [
-      "The case statement is similar to a series of if statements on the same expression.\n",
-      "In many occasions, you may want to compare the same variable with different variables."
-    ]
+    "description": "The case statement is similar to a series of if statements on the same expression.\n\nIn many occasions, you may want to compare the same variable with different variables."
   },
   "end case tag": {
     "prefix": "endcase",
@@ -440,10 +324,7 @@
       "{% when ${1:case} %}",
       "\t${2:content}"
     ],
-    "description": [
-      "The when statement is used in combination with the case statement.\n",
-      "It is used to check if the case is true."
-    ]
+    "description": "The when statement is used in combination with the case statement.\n\nIt is used to check if the case is true."
   },
 
 
@@ -455,15 +336,7 @@
       "\t${3:content}",
       "{% endfor %}"
     ],
-    "description": [
-      "To print all the variables in our custom collection, we can print all variables individually:\n",
-      "{{ custom.the_namespace.the_namespace_1.some_data }}\n",
-      "{{ custom.the_namespace.the_namespace_2.some_data }}\n",
-      "{{ custom.the_namespace.the_namespace_3.some_data }}\n",
-      "...\n",
-      "Or we can use a for loop.\n",
-      "For loops can be used to iterate over collections Drops, a range of Numbers or Arrays."
-    ]
+    "description": "To print all the variables in our custom collection, we can print all variables individually:\n\n{{ custom.the_namespace.the_namespace_1.some_data }}\n\n{{ custom.the_namespace.the_namespace_2.some_data }}\n\n{{ custom.the_namespace.the_namespace_3.some_data }}\n\n...\n\nOr we can use a for loop.\n\nFor loops can be used to iterate over collections Drops, a range of Numbers or Arrays."
   },
   "end for tag": {
     "prefix": "endfor",
@@ -476,11 +349,7 @@
       "\t${3:content}",
       "{% endfori %}"
     ],
-    "description": [
-      "This is an auto expandable for loop.\n",
-      "So if you for example use input fields:\n",
-      "When you add something to input field and save the template,\nthe fori loop will automatically add another section."
-    ]
+    "description": "This is an auto expandable for loop.\n\nSo if you for example use input fields:\n\nWhen you add something to input field and save the template,\nthe fori loop will automatically add another section."
   },
   "end fori loop tag": {
     "prefix": "endfori",
@@ -489,10 +358,7 @@
   "import_title attribute": {
     "prefix": "import_title:",
     "body": "import_title:\"${1:title}\"",
-    "description": [
-        "Use attribute to distinguish between imported collections.",
-        "Apply to fori tag for collection name, and inputs for name of fields"
-    ]
+    "description": "Use attribute to distinguish between imported collections.\nApply to fori tag for collection name, and inputs for name of fields"
   },
   "forloop index": {
     "prefix": "forloop.index",
@@ -555,20 +421,12 @@
   "unreconciled tag": {
     "prefix": "unreconciled",
     "body": "{% unreconciled ${1:value} as:indicator unreconciled_text:${2:description} %}",
-    "description": [
-      "Unreconciled tags are used to indicate whether or not a template in the working papers\n(account or reconciliation template) is reconciled;",
-      "this is used quite often and has a direct impact on the progress of the working papers.",
-      "When the formula within an unreconciled tag has zero as an outcome (not to be mistaken for empty),\nthe template will be fully reconciled and a green dot will be visible at the template level."
-    ]
+    "description": "Unreconciled tags are used to indicate whether or not a template in the working papers\n(account or reconciliation template) is reconciled;\nthis is used quite often and has a direct impact on the progress of the working papers.\nWhen the formula within an unreconciled tag has zero as an outcome (not to be mistaken for empty),\nthe template will be fully reconciled and a green dot will be visible at the template level."
   },
   "unreconciled without indicator tag": {
     "prefix": "unreconciled-withoutindicator",
     "body": "{% unreconciled ${1:value} %}",
-    "description": [
-      "Unreconciled tags are used to indicate whether or not a template in the working papers\n(account or reconciliation template) is reconciled;",
-      "this is used quite often and has a direct impact on the progress of the working papers.",
-      "When the formula within an unreconciled tag has zero as an outcome (not to be mistaken for empty),\nthe template will be fully reconciled and a green dot will be visible at the template level."
-    ]
+    "description": "Unreconciled tags are used to indicate whether or not a template in the working papers\n(account or reconciliation template) is reconciled;\nthis is used quite often and has a direct impact on the progress of the working papers.\nWhen the formula within an unreconciled tag has zero as an outcome (not to be mistaken for empty),\nthe template will be fully reconciled and a green dot will be visible at the template level."
   },
 
 
@@ -576,9 +434,7 @@
   "result tag": {
     "prefix": "result",
     "body": "{% result \"${1:name}\" ${2:content} %}",
-    "description": [
-      "If you want to reference a certain value or variable from\nreconciliation template A in another template, it can be done with the so-called result tags\nin Silverfin templating language (further on - STL)."
-    ]
+    "description": "If you want to reference a certain value or variable from\nreconciliation template A in another template, it can be done with the so-called result tags\nin Silverfin templating language (further on - STL)."
   },
 
 
@@ -586,18 +442,12 @@
   "rollforward tag": {
     "prefix": "rollforward",
     "body": "{% rollforward ${1:value_to_rollforward} ${2:target_input} %}",
-    "description": [
-      "Rollforward is used to copy data from a chosen period to a database variable in the current period.",
-      "This is done by pressing the copy data option under the action button in the Silverfin platform."
-    ]
+    "description": "Rollforward is used to copy data from a chosen period to a database variable in the current period.\nThis is done by pressing the copy data option under the action button in the Silverfin platform."
   },
   "rollforward period variable": {
     "prefix": "rollforward.period",
     "body": "rollforward.period",
-    "description": [
-      "It is possible to use rollforward.period to check from which period the data is copied.",
-      "This can be useful if you only want to rollforward in specific cases."
-    ]
+    "description": "It is possible to use rollforward.period to check from which period the data is copied.\nThis can be useful if you only want to rollforward in specific cases."
   },
   
 
@@ -609,9 +459,7 @@
       "\t${2:content}",
       "{% endlocale %}"
     ],
-    "description": [
-      "When using locale with logic tags, you can force a language and ignore the chosen user language."
-    ]
+    "description": "When using locale with logic tags, you can force a language and ignore the chosen user language."
   },
   "end locale tag": {
     "prefix": "endlocale",
@@ -623,34 +471,22 @@
   "include part tag": {
     "prefix": "include",
     "body": "{% include \"parts/${1:[part name]}\" %}",
-    "description": [
-      "Call a reconciliation part.\n",
-      "The code of reconciliation templates is stored in a main part and in 15 optional parts.\n",
-      "The main part is always loaded first, while the additional parts are only loaded when they are called."
-    ]
+    "description": "Call a reconciliation part.\n\nThe code of reconciliation templates is stored in a main part and in 15 optional parts.\n\nThe main part is always loaded first, while the additional parts are only loaded when they are called."
   },
   "include shared part tag": {
     "prefix": "include",
     "body": "{% include \"shared/${1:[shared part name]}\" %}",
-    "description": [
-      "Call a global shared part"
-    ]
+    "description": "Call a global shared part"
   },
   "include part tag with variables": {
     "prefix": "include",
     "body": "{% include \"parts/${1:[part name]}\" ${2:variable_a}:${3:variable_a_from_template} %}",
-    "description": [
-      "Call a reconciliation part with parameters.\n",
-      "The code of reconciliation templates is stored in a main part and in 15 optional parts.",
-      "The main part is always loaded first, while the additional parts are only loaded when they are called."
-    ]
+    "description": "Call a reconciliation part with parameters.\n\nThe code of reconciliation templates is stored in a main part and in 15 optional parts.\nThe main part is always loaded first, while the additional parts are only loaded when they are called."
   },
   "include shared part tag with variables": {
     "prefix": "include",
     "body": "{% include \"shared/${1:[part name]}\" ${2:variable_a}:${3:variable_a_from_template} %}",
-    "description": [
-      "Call global shared part with parameters."
-    ]
+    "description": "Call global shared part with parameters."
   },
 
 
@@ -658,9 +494,7 @@
   "linkto tag": {
     "prefix": "linkto",
     "body": "{% linkto period.reconciliations.${1:handle} %}${2:text}{% endlinkto %}",
-    "description": [
-      "Linkto tags can be used to jump to other templates or to jump to a specific section in the same or another template."
-    ]
+    "description": "Linkto tags can be used to jump to other templates or to jump to a specific section in the same or another template."
   },
   "end linkto tag": {
     "prefix": "endlinkto",
@@ -674,24 +508,17 @@
   "target linkto attribute": {
     "prefix": "target:",
     "body": "target:",
-    "description": [
-      "In order to jump to a specific section of a template, you should define the target.",
-      "As an example we want to jump to the additional explanation section in template benefit in kind."
-    ]
+    "description": "In order to jump to a specific section of a template, you should define the target.\nAs an example we want to jump to the additional explanation section in template benefit in kind."
   },
   "new tab linkto attribute": {
     "prefix": "new_tab:",
     "body": "new_tab:true",
-    "description": [
-      "Open the specific link in a new tab.\n"
-    ]
+    "description": "Open the specific link in a new tab.\n"
   },
   "button linkto attribute": {
     "prefix": "as:button",
     "body": "as:button",
-    "description": [
-      "Apply a button format to linkto hyperlink.\n"
-    ]
+    "description": "Apply a button format to linkto hyperlink.\n"
   },
 
 
@@ -721,17 +548,12 @@
   "adjustment transaction tag": {
     "prefix": "adjustmenttransaction",
     "body": "{% adjustmenttransaction account_number:${1:number} description:\"${2:text}\" value:${3:value} %}",
-    "description": [
-      "Define transaction inside Adjustment Button."
-    ]
+    "description": "Define transaction inside Adjustment Button."
   },
   "adjustment transaction with analytical dimension": {
     "prefix": "adjustmenttransaction-analytical",
     "body": "{% adjustmenttransaction account_number:${1:number} description:\"${2:text}\" value:${3:value} analytical_dimension_1_id:${4:dimension.code} %}",
-    "description": [
-      "Define transaction inside Adjustment Button with analytical dimension.\n",
-      "Use analytical_dimension_1_id to specify an analytical dimension or consolidation file."
-    ]
+    "description": "Define transaction inside Adjustment Button with analytical dimension.\n\nUse analytical_dimension_1_id to specify an analytical dimension or consolidation file."
   },
 
 
@@ -744,11 +566,7 @@
       "{::group}",
       "{% endnic %}"
     ],
-    "description": [
-      "Use to ensure delineated section of template remains on the same page on PDF export.\n",
-      "For accounts and reconciliation templates, first close and then open the group tag.",
-      "This is due to the fact that the group tag is already opened in advanced settings in styles of the template and/or of the header of the template."
-    ]
+    "description": "Use to ensure delineated section of template remains on the same page on PDF export.\n\nFor accounts and reconciliation templates, first close and then open the group tag.\nThis is due to the fact that the group tag is already opened in advanced settings in styles of the template and/or of the header of the template."
   },
 
 
@@ -772,17 +590,7 @@
   "signmarker tag": {
     "prefix": "signmarker",
     "body": "{% signmarker ${1:parameters} %}",
-    "description": [
-      "Use to markup where template can be digitally signed (using 3rd party software).\n",
-      "First add \"signmarker\" tag in code, close to where the actual signature would be located.",
-      "External provider will use these tags to add digital signatures.\n",
-      "Parameters:",
-      "name",
-      "email",
-      "phone",
-      "role",
-      "on_behalf_of\n"
-    ]
+    "description": "Use to markup where template can be digitally signed (using 3rd party software).\n\nFirst add \"signmarker\" tag in code, close to where the actual signature would be located.\nExternal provider will use these tags to add digital signatures.\n\nParameters:\nname\nemail\nphone\nrole\non_behalf_of\n"
   },
 
 
@@ -790,9 +598,7 @@
   "push tag": {
     "prefix": "push",
     "body": "{% push ${1:item} to:${2:array} %}",
-    "description": [
-        "Push tag will add an item at the end of your array."
-    ]
+    "description": "Push tag will add an item at the end of your array."
   },
   "pop tag": {
     "prefix": "pop",
@@ -805,12 +611,7 @@
   "change orientation tag": {
     "prefix": "changeorientation",
     "body": "{% changeorientation \"${1:landscape}{2:portrait}\" %}",
-    "description": [
-      "Use the {% changeorientation “orientation of choice” %} tag to change the orientation of PDF export.\n",
-      "Warning: Function will apply to everything below and will not close.",
-      "Once \"landscape\" is selected, all following content will appear in landscape.",
-      "To revert back to portrait, apply the tag again."
-    ]
+    "description": "Use the {% changeorientation “orientation of choice” %} tag to change the orientation of PDF export.\n\nWarning: Function will apply to everything below and will not close.\nOnce \"landscape\" is selected, all following content will appear in landscape.\nTo revert back to portrait, apply the tag again."
   },
 
 
@@ -818,9 +619,7 @@
   "currency configuration tag": {
     "prefix": "currencyconfiguration",
     "body": "{% currencyconfiguration %}",
-    "description": [
-      "Configure the formatting of \"currency\" filter within the tag in a template, regardless of the firm/locale level currency display settings"
-    ]
+    "description": "Configure the formatting of \"currency\" filter within the tag in a template, regardless of the firm/locale level currency display settings"
   },
   "end currency configuration tag": {
     "prefix": "endcurrencyconfiguration",
@@ -852,16 +651,12 @@
   "new page tag": {
     "prefix": "newpage",
     "body": "{% newpage${1| , \"landscape\" , \"portrait\" |}%}",
-    "description": [
-      "Insert a page break or start on a new page in the PDF export."
-    ]
+    "description": "Insert a page break or start on a new page in the PDF export."
   },
   "section break attribute": {
     "prefix": "section_break",
     "body": "{% newpage section_break:true %}",
-    "description": [
-      "Use to visualize the split between pages in input mode. Use with newpage tag"
-    ]
+    "description": "Use to visualize the split between pages in input mode. Use with newpage tag"
   },
 
 
@@ -869,90 +664,62 @@
   "input_validation": {
     "prefix": "input_validation",
     "body": "{% input_validation \"${1:validation_name}\" %}",
-    "description": [
-      "With input_validation you can validate how data is entered."
-    ]
+    "description": "With input_validation you can validate how data is entered."
   },
   "input_validation min": {
     "prefix": "min",
     "body": "min:${1:value}",
-    "description": [
-      "Minimum (inclusive) numeric value for an input_validation variable. Also applies to currency and percentage values."
-    ]
+    "description": "Minimum (inclusive) numeric value for an input_validation variable. Also applies to currency and percentage values."
   },
   "input_validation max": {
     "prefix": "max",
     "body": "max:${1:value}",
-    "description": [
-      "Maximum (inclusive) numeric value for an input_validation variable. Also applies to currency and percentage values."
-    ]
+    "description": "Maximum (inclusive) numeric value for an input_validation variable. Also applies to currency and percentage values."
   },
   "input_validation min_exclusive": {
     "prefix": "min_exclusive",
     "body": "min_exclusive:${1:0}",
-    "description": [
-      "Value must be strictly greater than this (exclusive lower bound).\n",
-      "min_exclusive:0 means the value must be greater than 0 (not equal to)."
-    ]
+    "description": "Value must be strictly greater than this (exclusive lower bound).\n\nmin_exclusive:0 means the value must be greater than 0 (not equal to)."
   },
   "input_validation max_exclusive": {
     "prefix": "max_exclusive",
     "body": "max_exclusive:${1:100}",
-    "description": [
-      "Value must be strictly less than this (exclusive upper bound)."
-    ]
+    "description": "Value must be strictly less than this (exclusive upper bound)."
   },
   "input_validation start_date": {
     "prefix": "start_date",
     "body": "start_date:\"${1:YYYY-MM-DD}\"",
-    "description": [
-      "Earliest allowed date for an input_validation variable."
-    ]
+    "description": "Earliest allowed date for an input_validation variable."
   },
   "input_validation end_date": {
     "prefix": "end_date",
     "body": "end_date:\"${1:YYYY-MM-DD}\"",
-    "description": [
-      "Latest allowed date for an input_validation variable."
-    ]
+    "description": "Latest allowed date for an input_validation variable."
   },
   "input_validation min_length": {
     "prefix": "min_length",
     "body": "min_length:${1:1}",
-    "description": [
-      "Minimum string length for an input_validation variable."
-    ]
+    "description": "Minimum string length for an input_validation variable."
   },
   "input_validation max_length": {
     "prefix": "max_length",
     "body": "max_length:${1:100}",
-    "description": [
-      "Maximum string length for an input_validation variable."
-    ]
+    "description": "Maximum string length for an input_validation variable."
   },
   "input_validation pattern": {
     "prefix": "pattern",
     "body": "pattern:\"${1:^regex$}\" validation_text:\"${2:Custom error message}\"",
-    "description": [
-      "Validate a string input against a regex pattern.\n",
-      "The pattern attribute is mandatory; validation_text is required to provide the custom error message shown when validation fails."
-    ]
+    "description": "Validate a string input against a regex pattern.\n\nThe pattern attribute is mandatory; validation_text is required to provide the custom error message shown when validation fails."
   },
   "input_validation pattern_flags": {
     "prefix": "pattern_flags",
     "body": "pattern_flags:\"${1:i}\"",
-    "description": [
-      "Optional regex modifiers for the pattern, e.g. 'i' for case-insensitive.\n",
-      "Use alongside the pattern attribute."
-    ]
+    "description": "Optional regex modifiers for the pattern, e.g. 'i' for case-insensitive.\n\nUse alongside the pattern attribute."
   },
   "validation attribute": {
     "prefix": "validation:",
     "body": "validation:${1:validation_name}",
-    "description": [
-    "After defining an input_validation variable, the validation attribute can be assigned to inputs.\n",
-    "In doing so the end user will be made aware of incorrect data inputs as well as making the template unreconciled in these cases."
-    ]
+    "description": "After defining an input_validation variable, the validation attribute can be assigned to inputs.\n\nIn doing so the end user will be made aware of incorrect data inputs as well as making the template unreconciled in these cases."
   },
 
 
@@ -960,25 +727,16 @@
   "as external account collection attribute": {
     "prefix": "as:external_account_collection",
     "body": "as:external_account_collection range:\"${1:6 4,7 4__7}\" company:\"${2:item}\"",
-    "description": [
-      "External account collections are used to be able to pick accounts from a certain range of external company accounts.\n",
-      "Ranges can be further refined by using comma's and/or double underscores.\n",
-      "These external account collections always require a company attribute.\n",
-      "This company attribute needs to refer to the item name of the current loop."
-    ]
+    "description": "External account collections are used to be able to pick accounts from a certain range of external company accounts.\n\nRanges can be further refined by using comma's and/or double underscores.\n\nThese external account collections always require a company attribute.\n\nThis company attribute needs to refer to the item name of the current loop."
   },
   "as external company collection attribute": {
     "prefix": "as:external_company_collection",
     "body": "as:external_company_collection companies_var:\"${1:selected_external_companies}\"",
-    "description": [
-      "External company collections are used to assign the companies selected in the input to a variable name that is defined in the companies_var."
-    ]
+    "description": "External company collections are used to assign the companies selected in the input to a variable name that is defined in the companies_var."
   },
   "external company single selection attribute": {
     "prefix": "single_selection:true",
     "body": "single_selection:true",
-    "description": [
-      "This attribute limits the amount of companies that can be selected in the external_company_collection to one."
-    ]
+    "description": "This attribute limits the amount of companies that can be selected in the external_company_collection to one."
   }
 }

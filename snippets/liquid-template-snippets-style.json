@@ -6,9 +6,7 @@
       "\t${1:content}",
       "{% endstripnewlines %}"
     ],
-    "description": [
-      "It removes any newline characters (line breaks) from a string. The tag newline must be used when a break within stripnewlines is needed."
-    ]
+    "description": "It removes any newline characters (line breaks) from a string. The tag newline must be used when a break within stripnewlines is needed."
   },
   "end stripnewlines tag": {
     "prefix": "endstripnewlines",
@@ -132,56 +130,32 @@
   "HTML Header 1": {
     "prefix": "h1",
     "body": "<h1>${1:content}</h1>",
-    "description": [
-      "Add opening and closing <h1> tags for section heading text formatting in HTML\n",
-      "<h1> is the largest heading and <h6> is the smallest\n",
-      "Cannot be used inside HTML tables within a Liquid template"
-    ]    
+    "description": "Add opening and closing <h1> tags for section heading text formatting in HTML\n\n<h1> is the largest heading and <h6> is the smallest\n\nCannot be used inside HTML tables within a Liquid template"    
   },
   "HTML Header 2": {
     "prefix": "h2",
     "body": "<h2>${1:content}</h2>",
-    "description": [
-      "Add opening and closing <h2> tags for section heading text formatting in HTML\n",
-      "<h1> is the largest heading and <h6> is the smallest\n",
-      "Cannot be used inside HTML tables within a Liquid template"
-    ]
+    "description": "Add opening and closing <h2> tags for section heading text formatting in HTML\n\n<h1> is the largest heading and <h6> is the smallest\n\nCannot be used inside HTML tables within a Liquid template"
   },
   "HTML Header 3": {
     "prefix": "h3",
     "body": "<h3>${1:content}</h3>",
-    "description": [
-      "Add opening and closing <h3> tags for section heading text formatting in HTML\n",
-      "<h1> is the largest heading and <h6> is the smallest\n",
-      "Cannot be used inside HTML tables within a Liquid template"
-    ]
+    "description": "Add opening and closing <h3> tags for section heading text formatting in HTML\n\n<h1> is the largest heading and <h6> is the smallest\n\nCannot be used inside HTML tables within a Liquid template"
   },
   "HTML Header 4": {
     "prefix": "h4",
     "body": "<h4>${1:content}</h4>",
-    "description": [
-      "Add opening and closing <h4> tags for section heading text formatting in HTML\n",
-      "<h1> is the largest heading and <h6> is the smallest\n",
-      "Cannot be used inside HTML tables within a Liquid template"
-    ]
+    "description": "Add opening and closing <h4> tags for section heading text formatting in HTML\n\n<h1> is the largest heading and <h6> is the smallest\n\nCannot be used inside HTML tables within a Liquid template"
   },
   "HTML Header 5": {
     "prefix": "h5",
     "body": "<h5>${1:content}</h5>",
-    "description": [
-      "Add opening and closing <h5> tags for section heading text formatting in HTML\n",
-      "<h1> is the largest heading and <h6> is the smallest\n",
-      "Cannot be used inside HTML tables within a Liquid template"
-    ]
+    "description": "Add opening and closing <h5> tags for section heading text formatting in HTML\n\n<h1> is the largest heading and <h6> is the smallest\n\nCannot be used inside HTML tables within a Liquid template"
   },
   "HTML Header 6": {
     "prefix": "h6",
     "body": "<h6>${1:content}</h6>",
-    "description": [
-      "Add opening and closing <h6> tags for section heading text formatting in HTML\n",
-      "<h1> is the largest heading and <h6> is the smallest\n",
-      "Cannot be used inside HTML tables within a Liquid template"
-    ]
+    "description": "Add opening and closing <h6> tags for section heading text formatting in HTML\n\n<h1> is the largest heading and <h6> is the smallest\n\nCannot be used inside HTML tables within a Liquid template"
   },
 
   "HTML a-tags": {

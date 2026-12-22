@@ -1113,12 +1113,12 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Return the post code from the company settings</td>
       </tr>
       <tr>
-        <td><code>company.street</code></td>
-        <td>Return the street from the company settings</td>
+        <td><code>company.registration_number</code></td>
+        <td>Return the registration number from the company settings</td>
       </tr>
       <tr>
-        <td><code>company.vat_identifier</code></td>
-        <td>Return the vat identifier from the company settings</td>
+        <td><code>company.street</code></td>
+        <td>Return the street from the company settings</td>
       </tr>
       <tr>
         <td colspan="2">&emsp;</td>

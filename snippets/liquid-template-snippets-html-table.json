@@ -76,74 +76,47 @@
   "HTML width class": {
     "prefix": "usr-width-",
     "body": "usr-width-${1:1__100}",
-    "description": [
-      "Add class to set column width",
-      "to % value in range 1 - 100"
-    ]
+    "description": "Add class to set column width\nto % value in range 1 - 100"
   },
   "HTML bordered class": {
     "prefix": "usr-bordered",
     "body": "usr-bordered",
-    "description": [
-      "Add class to <table> element",
-      "automatically adds borders to the entire table."
-    ]
+    "description": "Add class to <table> element\nautomatically adds borders to the entire table."
   },
   "HTML align left class": {
     "prefix": "usr-align-left",
     "body": "usr-align-left",
-    "description": [
-      "Add class to horizontally align\n",
-      "content to left of table cell"
-    ]
+    "description": "Add class to horizontally align\n\ncontent to left of table cell"
   },
   "HTML align center class": {
     "prefix": "usr-align-center",
     "body": "usr-align-center",
-    "description": [
-      "Add class to horizontally align\n",
-      "content to center of table cell"
-    ]
+    "description": "Add class to horizontally align\n\ncontent to center of table cell"
   },
   "HTML align right class": {
     "prefix": "usr-align-right",
     "body": "usr-align-right",
-    "description": [
-      "Add class to horizontally align\n",
-      "content to right of table cell"
-    ] 
+    "description": "Add class to horizontally align\n\ncontent to right of table cell" 
   },
   "HTML align justify class": {
     "prefix": "usr-align-justify",
     "body": "usr-align-justify",
-    "description": [
-      "Add class to horizontally\n",
-      "justify content of table cell"
-    ]
+    "description": "Add class to horizontally\n\njustify content of table cell"
   },
   "HTML vertical align top class": {
     "prefix": "usr-valign-top",
     "body": "usr-valign-top",
-    "description": [
-      "Add class to vertically align\n", 
-      "content to top of table cell"
-    ]
+    "description": "Add class to vertically align\n\ncontent to top of table cell"
   },
   "HTML vertical align center class": {
     "prefix": "usr-valign-center",
     "body": "usr-valign-center",
-    "description": [
-      "Add class to vertically align\n",
-      "content to center of table cell"
-    ]
+    "description": "Add class to vertically align\n\ncontent to center of table cell"
   },
   "HTML vertical align bottom class": {
     "prefix": "usr-valign-bottom",
     "body": "usr-valign-bottom",
-    "description": [
-      "Add class to vertically align\n",
-      "content to bottom of table cell"
-    ]
+    "description": "Add class to vertically align\n\ncontent to bottom of table cell"
   },
 
   "HTML line top class": {
@@ -205,10 +178,7 @@
   "HTML repeated header class": {
     "prefix": "usr-repeated-header",
     "body": "usr-repeated-header",
-    "description": [
-      "Add class to long tables to repeat\n",
-      "table header on new pages in PDF export"
-    ]
+    "description": "Add class to long tables to repeat\n\ntable header on new pages in PDF export"
   },
   "HTML no left padding": {
     "prefix": "usr-no-left-padding",
