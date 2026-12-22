@@ -6,7 +6,8 @@
     },
   "end comment tag": {
     "prefix": "endcomment",
-    "body": "{% endcomment %}"
+    "body": "{% endcomment %}",
+    "description": "Close the {% comment %} block"
   },
   "input comment tag": {
     "prefix": "ic",
@@ -15,7 +16,8 @@
   },
   "end input comment tag": {
     "prefix": "endic",
-    "body": "{% endic %}"
+    "body": "{% endic %}",
+    "description": "Close the {% ic %} block"
   },
   "non-input comment tag": {
     "prefix": "nic",
@@ -24,7 +26,8 @@
   },
   "end non-input comment tag": {
     "prefix": "endnic",
-    "body": "{% endnic %}"
+    "body": "{% endnic %}",
+    "description": "Close the {% nic %} block"
   },
 
 
@@ -46,7 +49,8 @@
   },
   "end capture tag": {
     "prefix": "endcapture",
-    "body": "{% endcapture %}"
+    "body": "{% endcapture %}",
+    "description": "Close the {% capture %} block"
   },
 
 
@@ -247,7 +251,8 @@
   },
   "end if tag": {
     "prefix": "endif",
-    "body": "{% endif %}"
+    "body": "{% endif %}",
+    "description": "Close the {% if %} block"
   },
   "else tag": {
     "prefix": "else",
@@ -287,7 +292,8 @@
   },
   "end ifi tag": {
     "prefix": "endifi",
-    "body": "{% endifi %}"
+    "body": "{% endifi %}",
+    "description": "Close the {% ifi %} block"
   },
   "unless tag": {
     "prefix": "unless",
@@ -300,7 +306,8 @@
   },
   "end unless tag": {
     "prefix": "endunless",
-    "body": "{% endunless %}"
+    "body": "{% endunless %}",
+    "description": "Close the {% unless %} block"
   },
   "case tag": {
     "prefix": "case",
@@ -316,7 +323,8 @@
   },
   "end case tag": {
     "prefix": "endcase",
-    "body": "{% endcase %}"
+    "body": "{% endcase %}",
+    "description": "Close the {% case %} block"
   },
   "when tag": {
     "prefix": "when",
@@ -340,7 +348,8 @@
   },
   "end for tag": {
     "prefix": "endfor",
-    "body": "{% endfor %}"
+    "body": "{% endfor %}",
+    "description": "Close the {% for %} loop"
   },
   "fori loop tag": {
     "prefix": "fori",
@@ -353,7 +362,8 @@
   },
   "end fori loop tag": {
     "prefix": "endfori",
-    "body": "{% endfori %}"
+    "body": "{% endfori %}",
+    "description": "Close the {% fori %} loop"
   },
   "import_title attribute": {
     "prefix": "import_title:",
@@ -463,7 +473,8 @@
   },
   "end locale tag": {
     "prefix": "endlocale",
-    "body": "{% endlocale %}"
+    "body": "{% endlocale %}",
+    "description": "Close the {% locale %} block"
   },
 
 
@@ -498,7 +509,8 @@
   },
   "end linkto tag": {
     "prefix": "endlinkto",
-    "body": "{% endlinkto %}"
+    "body": "{% endlinkto %}",
+    "description": "Close the {% linkto %} block"
   },
   "target tag": {
     "prefix": "target",
@@ -543,7 +555,8 @@
   },
   "end adjustment button tag": {
     "prefix": "endadjustmentbutton",
-    "body": "{% endadjustmentbutton %}"
+    "body": "{% endadjustmentbutton %}",
+    "description": "Close the {% adjustmentbutton %} block"
   },
   "adjustment transaction tag": {
     "prefix": "adjustmenttransaction",
@@ -582,7 +595,8 @@
   },
   "end addnewinputs tag": {
     "prefix": "endaddnewinputs",
-    "body": "{% endaddnewinputs %}"
+    "body": "{% endaddnewinputs %}",
+    "description": "Close the {% addnewinputs %} block"
   },
 
 
@@ -623,7 +637,8 @@
   },
   "end currency configuration tag": {
     "prefix": "endcurrencyconfiguration",
-    "body": "{% endcurrencyconfiguration %}"
+    "body": "{% endcurrencyconfiguration %}",
+    "description": "Close the {% currencyconfiguration %} block"
   },
   "currency configuration zero format attribute": {
     "prefix": "zero_format:",
