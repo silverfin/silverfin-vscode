@@ -199,12 +199,12 @@
 
   "Company drop (with options)": {
     "prefix": "company.",
-    "body": "company.${1|analytical_type_1_codes,analytical_type_2_codes,analytical_type_3_codes,analytical_type_4_codes,city,company_form,company_type,country,country_code,currency,custom,external_companies,file_code,locales,name,periods_per_year,postalcode,registration_number,street,vat_number|}",
+    "body": "company.${1|analytical_type_0_codes,analytical_type_1_codes,analytical_type_2_codes,analytical_type_3_codes,analytical_type_4_codes,city,company_form,company_type,country,country_code,currency,custom,external_companies,file_code,locales,name,periods_per_year,postalcode,registration_number,street,vat_number|}",
     "description": "Return all drops under the Company drop"
   },
   "Dimension/company set drop": {
     "prefix": "analytical_type_",
-    "body": "analytical_type_${1|1,2,3,4|}_codes",
+    "body": "analytical_type_${1:0}_codes",
     "description": "Returns drop of dimensions/companies in an analytical/consolidation file (drop)"
   },
   "Dimension/company reference drop": {
