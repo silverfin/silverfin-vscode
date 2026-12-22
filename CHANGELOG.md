@@ -14,6 +14,7 @@ All notable changes to the "silverfin-development-toolkit" extension will be doc
 - Fix `return_value_in_millions` / `return_value_in_thousands` → the documented `return_values_in_millions` / `return_values_in_thousands` in the accounts option lists
 - Fix `star` → `starred` in the `reconciliations.` option list
 - `analytical_type_` now lets you pick type 1–4 instead of inserting a literal `(0..x)`
+- `document`, `documents`, `file_name`, `link` and `string_value` no longer insert a leading dot: type the dot first (`custom.x.document`)
 - Remove the liquid test snippet, which had not loaded since 1.19.0
 - Add the format, naming and registration rules to `snippets/GUIDELINES.md`, and update the README reference
 
