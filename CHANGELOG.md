@@ -2,6 +2,119 @@
 
 All notable changes to the "silverfin-development-toolkit" extension will be documented in this file.
 
+## [1.28.0]
+
+**Snippet triggers renamed.** Every trigger now follows one naming rule (see `snippets/GUIDELINES.md`): it is the Liquid text you would type, up to the first value. 88 triggers changed and the old names no longer complete; the full list is below.
+
+- Add snippets for `assign_errors`, `assign_option`, signmarker `first_name` / `last_name` / `deadline_date`, `include_zeros_with_details`, `registration_number`, `vat_number`, `updated_at`, `updated_by`, `reference`, `code`, `return_values_in_ones`, `firm.name` and the plain `results.result_name` form
+- Replace the deprecated `vat_identifier` snippets with `registration_number`, and accept `registration_number` and `vat_number` in the liquid test schema
+- Give every closing-tag snippet a description, and give snippets that share a trigger distinct descriptions; merge the two identical `starred` snippets
+- Use one format in all snippet files (single-string descriptions, string bodies for one-line snippets)
+- Fix `including_zeros` → `include_zeros` in the `accounts.` option list
+- Fix `return_value_in_millions` / `return_value_in_thousands` → the documented `return_values_in_millions` / `return_values_in_thousands` in the accounts option lists
+- Fix `star` → `starred` in the `reconciliations.` option list
+- `analytical_type_` now lets you pick type 1–4 instead of inserting a literal `(0..x)`
+- Remove the liquid test snippet, which had not loaded since 1.19.0
+- Add the format, naming and registration rules to `snippets/GUIDELINES.md`, and update the README reference
+
+`cautiontext` snippets need 1.27.0 or later: if they seem missing, update the extension.
+
+<details>
+<summary>Old → new triggers (88)</summary>
+
+| Old | New |
+|---|---|
+| `accounts.[account_number].` | `accounts.` |
+| `analytical_type_(0..x)_codes` | `analytical_type_` |
+| `people.[some_person].` | `people.` |
+| `adjustments.[adjustment_number].` | `adjustments.` |
+| `reconciliations.[reconciliation_handle].` | `reconciliations.` |
+| `reports.[report_handle]` | `reports.` |
+| `reports.[report_handle].` | `reports.` |
+| `external_companies.period.accounts` | `external_companies.period.accounts.` |
+| `external_companies.period.reconciliations` | `external_companies.period.reconciliations.` |
+| `consolidated_companies.period.accounts` | `consolidated_companies.period.accounts.` |
+| `consolidated_companies.period.adjustments` | `consolidated_companies.period.adjustments.` |
+| `default` | `default:` |
+| `allow_false` | `allow_false:` |
+| `Split` | `split:` |
+| `join` | `join:` |
+| `map` | `map:` |
+| `range` | `range:` |
+| `group_by` | `group_by:` |
+| `index_by` | `index_by:` |
+| `where` | `where:` |
+| `analytical_code` | `analytical_code:` |
+| `date: DD/MM/YYYY` | `date:` |
+| `date: YYYY-MM-DD` | `date:` |
+| `"now"` | `now` |
+| `localized_date` | `localized_date:` |
+| `advance_years` | `advance_years:` |
+| `advance_months` | `advance_months:` |
+| `advance_weeks` | `advance_weeks:` |
+| `advance_days` | `advance_days:` |
+| `advance_hours` | `advance_hours:` |
+| `advance_minutes` | `advance_minutes:` |
+| `advance_seconds` | `advance_seconds:` |
+| `retract_years` | `retract_years:` |
+| `retract_months` | `retract_months:` |
+| `retract_weeks` | `retract_weeks:` |
+| `retract_days` | `retract_days:` |
+| `retract_hours` | `retract_hours:` |
+| `retract_minutes` | `retract_minutes:` |
+| `retract_seconds` | `retract_seconds:` |
+| `ABS(` | `ABS` |
+| `ceil` | `ceil:` |
+| `floor` | `floor:` |
+| `invert` | `invert:` |
+| `modulo` | `modulo:` |
+| `at_least` | `at_least:` |
+| `at_most` | `at_most:` |
+| `remove` | `remove:` |
+| `replace` | `replace:` |
+| `append` | `append:` |
+| `prepend` | `prepend:` |
+| `slice` | `slice:` |
+| `.string_value` | `string_value` |
+| `class` | `class=` |
+| `colspan` | `colspan=` |
+| `fontsize` | `font` |
+| `fontcolor` | `font` |
+| `infotextinline` | `infotext` |
+| `infotextblock` | `infotext` |
+| `infotexthover` | `infotext` |
+| `cautiontextinline` | `cautiontext` |
+| `cautiontextblock` | `cautiontext` |
+| `cautiontexthover` | `cautiontext` |
+| `<p>` | `p` |
+| `anchor`, `a` | `a` |
+| `assign [dynamic]` | `assign` |
+| `.document` | `document` |
+| `.documents` | `documents` |
+| `.file_name` | `file_name` |
+| `.link` | `link` |
+| `precision` | `precision:` |
+| `ifelse` | `if` |
+| `limit` | `limit:` |
+| `offset` | `offset:` |
+| `unreconciled-withoutindicator` | `unreconciled` |
+| `adjustmentbuttonwithpurpose` | `adjustmentbutton` |
+| `adjustmenttransaction-analytical` | `adjustmenttransaction` |
+| `section_break` | `newpage` |
+| `min` | `min:` |
+| `max` | `max:` |
+| `min_exclusive` | `min_exclusive:` |
+| `max_exclusive` | `max_exclusive:` |
+| `start_date` | `start_date:` |
+| `end_date` | `end_date:` |
+| `min_length` | `min_length:` |
+| `max_length` | `max_length:` |
+| `pattern` | `pattern:` |
+| `pattern_flags` | `pattern_flags:` |
+| `single_selection:true` | `single_selection:` |
+
+</details>
+
 ## [1.27.0]
 - Add missing Liquid snippets (drops, filters, input_validation attributes, table classes) and refresh the README reference
 
