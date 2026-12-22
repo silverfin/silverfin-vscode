@@ -415,7 +415,9 @@
                 "properties": {
                   "company_form": false,
                   "name": false,
-                  "vat_identifier": false
+                  "vat_identifier": false,
+                  "registration_number": false,
+                  "vat_number": false
                 }
               }
             },
