@@ -119,7 +119,7 @@ This SCHEMA is going to be applied to files that end with `_liquid_test.yml`.
 You can run your Liquid Tests directly from VS Code with the click of a button and visualize the test results on top of the YAML file itself (You must have a registered API with Silverfin to have access to these features).
 If you are running individual tests, you can also see the results of the test in the output panel (an HTML version of your template).
 
-In addition, this extension will enable **code snippets** for `.liquid` & liquid testing `.yml` files. Please refer to **Snippets** section below for a full list of snippets.
+In addition, this extension will enable **code snippets** for `.liquid` files. Please refer to **Snippets** section below for a full list of snippets.
 
 ## Snippets
 
