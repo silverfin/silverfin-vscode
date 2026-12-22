@@ -119,7 +119,7 @@ This SCHEMA is going to be applied to files that end with `_liquid_test.yml`.
 You can run your Liquid Tests directly from VS Code with the click of a button and visualize the test results on top of the YAML file itself (You must have a registered API with Silverfin to have access to these features).
 If you are running individual tests, you can also see the results of the test in the output panel (an HTML version of your template).
 
-In addition, this extension will enable **code snippets** for `.liquid` & liquid testing `.yml` files. Please refer to **Snippets** section below for a full list of snippets.
+In addition, this extension will enable **code snippets** for `.liquid` files. Please refer to **Snippets** section below for a full list of snippets.
 
 ## Snippets
 
@@ -182,35 +182,35 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add an <code>indent</code> tag with the possible indentation levels listed</td>
       </tr>
       <tr>
-        <td><code>fontsize</code></td>
+        <td><code>font</code></td>
         <td>Add a <code>font</code> tag with the possible options for font-size listed</td>
       </tr>
       <tr>
-        <td><code>fontcolor</code></td>
+        <td><code>font</code></td>
         <td>Add a <code>font</code> tag with the hex-colour attribute included</td>
       </tr>
       <tr>
-        <td><code>infotextinline</code></td>
+        <td><code>infotext</code></td>
         <td>Add <em>inline</em> <code>infotext</code> inside <code>ic</code> tags</td>
       </tr>
       <tr>
-        <td><code>infotextblock</code></td>
+        <td><code>infotext</code></td>
         <td>Add <em>full-width</em> <code>infotext</code> inside <code>ic</code> tags</td>
       </tr>
       <tr>
-        <td><code>infotexthover</code></td>
+        <td><code>infotext</code></td>
         <td>Add <code>infotext</code> with the as="hover" attribute</td>
       </tr>
       <tr>
-        <td><code>cautiontextinline</code></td>
+        <td><code>cautiontext</code></td>
         <td>Add <em>inline</em> <code>cautiontext</code> inside <code>ic</code> tags</td>
       </tr>
       <tr>
-        <td><code>cautiontextblock</code></td>
+        <td><code>cautiontext</code></td>
         <td>Add <em>full-width</em> <code>cautiontext</code> inside <code>ic</code> tags</td>
       </tr>
       <tr>
-        <td><code>cautiontexthover</code></td>
+        <td><code>cautiontext</code></td>
         <td>Add <code>cautiontext</code> tag with the as="hover" attribute</td>
       </tr>
       <tr>
@@ -221,7 +221,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td colspan="2"><b>HTML styling</b></td>
       </tr>
       <tr>
-        <td><code>&lt;p&gt;</code></td>
+        <td><code>p</code></td>
         <td>Add opening and closing <code>&lt;p&gt;</code> tags for paragraph text formatting in HTML</td>
       </tr>
       <tr>
@@ -268,7 +268,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         </td>
       </tr>
       <tr>
-        <td><code>a, anchor</code></td>
+        <td><code>a</code></td>
         <td>Add opening and closing <code>&lt;a&gt;</code> tags for hyperlink text formatting in HTML</td>
       </tr>
       <tr>
@@ -320,7 +320,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add an <code>assign</code> tag for variables</td>
       </tr>
       <tr>
-        <td><code>assign [dynamic]</code></td>
+        <td><code>assign</code></td>
         <td>Add an <code>assign</code> tag for dynamic variables</td>
       </tr>
       <tr>
@@ -366,7 +366,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add the attribute for a currency input</td>
       </tr>
       <tr>
-        <td><code>&emsp;&emsp;as:currency,invert:true</code></td>
+        <td><code>&emsp;&emsp;as:currency,invert:</code></td>
         <td>Add the attribute for a currency input with inverted value stored in database</td>
       </tr>
       <tr>
@@ -386,7 +386,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add the sub-attribute to define the precision on a percentage input</td>
       </tr>
       <tr>
-        <td><code>&emsp;&emsp;strip_insignificant_zeros</code></td>
+        <td><code>&emsp;&emsp;strip_insignificant_zeros:</code></td>
         <td>Add the sub-attribute to strip the final decimal zeros from a percentage value on an input</td>
       </tr>
       <tr>
@@ -426,15 +426,11 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add the attribute to show names of all attached documents of a relevant custom value</td>
       </tr>
       <tr>
-        <td><code>&emsp;&emsp;[some documents].size</code></td>
-        <td>Count number of files attached of a relevant custom value</td>
-      </tr>
-      <tr>
-        <td><code>&emsp;&emsp;[some document].file_name</code></td>
+        <td><code>&emsp;&emsp;file_name</code></td>
         <td>Render name of relevant document</td>
       </tr>
       <tr>
-        <td><code>&emsp;&emsp;[some document].link</code></td>
+        <td><code>&emsp;&emsp;link</code></td>
         <td>Render link to preview of relevant document</td>
       </tr>
       <tr>
@@ -482,6 +478,10 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add the assign attribute to assign input value to a variable</td>
       </tr>
       <tr>
+        <td><code>&emsp;assign_option:</code></td>
+        <td>Add the assign_option attribute to a select input to assign the chosen option as presented, instead of its option value, to a variable</td>
+      </tr>
+      <tr>
         <td><code>&emsp;validation:</code></td>
         <td>Add the validation attribute to add an input_validation variable to an input</td>
       </tr>
@@ -516,7 +516,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add opening and closing <code>if</code> tags</td>
       </tr>
       <tr>
-        <td><code>if else</code></td>
+        <td><code>if</code></td>
         <td>Add opening and closing <code>if</code> tags with <code>else</code> statement</td>
       </tr>
       <tr>
@@ -575,11 +575,11 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Only add a closing <code>for</code> loop tag</td>
       </tr>
       <tr>
-        <td><code>&emsp;limit</code></td>
+        <td><code>&emsp;limit:</code></td>
         <td>Add the limit attribute to a for loop</td>
       </tr>
       <tr>
-        <td><code>&emsp;offset</code></td>
+        <td><code>&emsp;offset:</code></td>
         <td>Add the offset attribute to a for loop</td>
       </tr>
       <tr>
@@ -595,7 +595,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Only add a closing <code>fori</code> loop tag</td>
       </tr>
       <tr>
-        <td><code>&emsp;import_title</code></td>
+        <td><code>&emsp;import_title:</code></td>
         <td>Add import_title attribute to _both_ fori loops and inputs within fori loop when importing reconciliation data to distinguish between different collections</td>
       </tr>
       <tr>
@@ -642,7 +642,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add the <code>unreconciled</code> tag as an indicator with unreconciled text</td>
       </tr>
       <tr>
-        <td><code>unreconciled-withoutindicator</code></td>
+        <td><code>unreconciled</code></td>
         <td>Add the <code>unreconciled</code> tag as an indicator with unreconciled text</td>
       </tr>
       <tr>
@@ -744,7 +744,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add opening and closing <code>adjustmentbutton</code> tags</td>
       </tr>
       <tr>
-        <td><code>adjustmentbuttonwithpurpose</code></td>
+        <td><code>adjustmentbutton</code></td>
         <td>Add an <code>adjustmentbutton</code> tag with a purpose attribute</td>
       </tr>
       <tr>
@@ -756,7 +756,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add <code>adjustmenttransaction</code> tag</td>
       </tr>
       <tr>
-        <td><code>adjustmenttransaction-analytical</code></td>
+        <td><code>adjustmenttransaction</code></td>
         <td>Add <code>adjustmenttransaction</code> tag with analytical dimension</td>
       </tr>
       <tr>
@@ -795,6 +795,18 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
       <tr>
         <td><code>signmarker</code></td>
         <td>Add a <code>signmarker</code> tag</td>
+      </tr>
+      <tr>
+        <td><code>&emsp;first_name:</code></td>
+        <td>Add the first name of the signer to a signmarker tag</td>
+      </tr>
+      <tr>
+        <td><code>&emsp;last_name:</code></td>
+        <td>Add the last name of the signer to a signmarker tag</td>
+      </tr>
+      <tr>
+        <td><code>&emsp;deadline_date:</code></td>
+        <td>Add the date by which the document must be signed to a signmarker tag</td>
       </tr>
       <tr>
         <td colspan="2">&emsp;</td>
@@ -838,23 +850,23 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Only add closing <code>currencyconfiguration</code> tag</td>
       </tr>
       <tr>
-        <td><code>&emsp;zero_format</code></td>
+        <td><code>&emsp;zero_format:</code></td>
         <td>Add attribute to set format of zeroes to "0" or "-"</td>
       </tr>
       <tr>
-        <td><code>&emsp;negative_format</code></td>
+        <td><code>&emsp;negative_format:</code></td>
         <td>Add attribute to set format of negative numbers to "-xxx" or "(xxx)"</td>
       </tr>
       <tr>
-        <td><code>&emsp;precision</code></td>
+        <td><code>&emsp;precision:</code></td>
         <td>Add attribute to set number of decimal places</td>
       </tr>
       <tr>
-        <td><code>&emsp;delimiter</code></td>
+        <td><code>&emsp;delimiter:</code></td>
         <td>Add attribute to set style of delimiters to "x,xxx", "x.xxx", "xxxx", or "x xxx"</td>
       </tr>
       <tr>
-        <td><code>&emsp;separator</code></td>
+        <td><code>&emsp;separator:</code></td>
         <td>Add attribute to set style of decimal separator to either "x,xx" or "x.xx"</td>
       </tr>
       <tr>
@@ -869,7 +881,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add a newpage tag to signify the start of a new page in the PDF export with optional orientation attribute</td>
       </tr>
       <tr>
-        <td><code>section_break</code></td>
+        <td><code>newpage</code></td>
         <td>Add the attribute to create section breaks within input mode</td>
       </tr>
       <tr>
@@ -884,48 +896,52 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add an input_validation variable with the possible attributes</td>
       </tr>
       <tr>
-        <td><code>&emsp;min</code></td>
+        <td><code>&emsp;min:</code></td>
         <td>Add a minimum (inclusive) numeric value</td>
       </tr>
       <tr>
-        <td><code>&emsp;max</code></td>
+        <td><code>&emsp;max:</code></td>
         <td>Add a maximum (inclusive) numeric value</td>
       </tr>
       <tr>
-        <td><code>&emsp;min_exclusive</code></td>
+        <td><code>&emsp;min_exclusive:</code></td>
         <td>Add an exclusive lower bound (value must be strictly greater than)</td>
       </tr>
       <tr>
-        <td><code>&emsp;max_exclusive</code></td>
+        <td><code>&emsp;max_exclusive:</code></td>
         <td>Add an exclusive upper bound (value must be strictly less than)</td>
       </tr>
       <tr>
-        <td><code>&emsp;start_date</code></td>
+        <td><code>&emsp;start_date:</code></td>
         <td>Add the earliest allowed date</td>
       </tr>
       <tr>
-        <td><code>&emsp;end_date</code></td>
+        <td><code>&emsp;end_date:</code></td>
         <td>Add the latest allowed date</td>
       </tr>
       <tr>
-        <td><code>&emsp;min_length</code></td>
+        <td><code>&emsp;min_length:</code></td>
         <td>Add a minimum string length</td>
       </tr>
       <tr>
-        <td><code>&emsp;max_length</code></td>
+        <td><code>&emsp;max_length:</code></td>
         <td>Add a maximum string length</td>
       </tr>
       <tr>
-        <td><code>&emsp;pattern</code></td>
+        <td><code>&emsp;pattern:</code></td>
         <td>Add a regex pattern a string input must match, together with the required validation_text error message</td>
       </tr>
       <tr>
-        <td><code>&emsp;pattern_flags</code></td>
+        <td><code>&emsp;pattern_flags:</code></td>
         <td>Add optional regex modifiers to a pattern (e.g. 'i' for case-insensitive)</td>
       </tr>
       <tr>
         <td><code>&emsp;validation:</code></td>
         <td>Assign an input_validation variable to an input via the validation attribute</td>
+      </tr>
+      <tr>
+        <td><code>&emsp;assign_errors:</code></td>
+        <td>Assign the validation warnings of an input to a variable (blank when nothing is wrong)</td>
       </tr>
       <tr>
         <td colspan="2">&emsp;</td>
@@ -935,15 +951,15 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td colspan="2"><b>External collection attributes</b></td>
       </tr>
       <tr>
-        <td><code>external_account_collection</code></td>
+        <td><code>as:external_account_collection</code></td>
         <td>Add the attribute for an external account collection and define the account range</td>
       </tr>
       <tr>
-        <td><code>external_company_collection</code></td>
+        <td><code>as:external_company_collection</code></td>
         <td>Add the attribute for an external company collection which assigns the companies selected in the input to a variable name</td>
       </tr>
       <tr>
-        <td><code>single_selection:true</code></td>
+        <td><code>single_selection:</code></td>
         <td>Add the attribute which limits the external company collection to a single item</td>
       </tr>
       <tr>
@@ -960,7 +976,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td colspan="2"><b>Account Drops</b></td>
       </tr>
       <tr>
-        <td><code>accounts.[account_number].</code></td>
+        <td><code>accounts.</code></td>
         <td>Access a single account and its properties (value, name, number, transactions, etc.)</td>
       </tr>
       <tr>
@@ -1014,6 +1030,10 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Return an accounts drop that includes <em>all</em> accounts, including those with a zero balance</td>
       </tr>
       <tr>
+        <td><code>accounts.include_zeros_with_details</code></td>
+        <td>Return an accounts drop that also includes zero-balance accounts carrying corrections, attachments or texts</td>
+      </tr>
+      <tr>
         <td><code>accounts.name</code></td>
         <td>Return the name of the first account in this drop</td>
       </tr>
@@ -1042,6 +1062,13 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
       <tr>
         <td>
           <code>accounts.</code><br>
+          <code>return_values_in_ones</code>
+        </td>
+        <td>Display the value of the individual account drops in the created accounts drop in ones</td>
+      </tr>
+      <tr>
+        <td>
+          <code>accounts.</code><br>
           <code>return_values_in_thousands</code>
         </td>
         <td>Display the value of the individual account drops in the created accounts drop in thousands</td>
@@ -1060,9 +1087,17 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
       <tr>
         <td>
           <code>company.</code><br>
-          <code>analytical_type_(0..x)_codes</code>
+          <code>analytical_type_</code>
         </td>
         <td>Returns drop with information about dimensions/companies in an analytical/consolidation file</td>
+      </tr>
+      <tr>
+        <td><code>dimension.reference</code></td>
+        <td>Return the name of a dimension/company category, on an item of <code>analytical_type_(0..x)_codes</code></td>
+      </tr>
+      <tr>
+        <td><code>dimension.code</code></td>
+        <td>Return the unique code of a dimension/company category, to use with the <code>analytical_code</code> filter, on an item of <code>analytical_type_(0..x)_codes</code></td>
       </tr>
       <tr>
         <td><code>company.city</code></td>
@@ -1113,23 +1148,41 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Return the post code from the company settings</td>
       </tr>
       <tr>
+        <td><code>company.registration_number</code></td>
+        <td>Return the registration number from the company settings</td>
+      </tr>
+      <tr>
         <td><code>company.street</code></td>
         <td>Return the street from the company settings</td>
       </tr>
       <tr>
-        <td><code>company.vat_identifier</code></td>
-        <td>Return the vat identifier from the company settings</td>
+        <td><code>company.vat_number</code></td>
+        <td>Return the VAT number from the company settings, when it differs from the registration number</td>
       </tr>
       <tr>
         <td colspan="2">&emsp;</td>
       </tr>
       <!-- Custom drops -->
+      <tr>
+        <td colspan="2"><b>Custom Drops</b></td>
+      </tr>
+      <tr>
+        <td><code>custom.[namespace].[key].updated_at</code></td>
+        <td>Return the time a custom drop was last updated (registered per iteration inside for and fori loops)</td>
+      </tr>
+      <tr>
+        <td><code>custom.[namespace].[key].updated_by.</code></td>
+        <td>Return the name or email of the user that last updated a custom drop (registered per iteration inside for and fori loops)</td>
+      </tr>
+      <tr>
+        <td colspan="2">&emsp;</td>
+      </tr>
       <!-- People drops -->
       <tr>
         <td colspan="2"><b>People Drops</b></td>
       </tr>
       <tr>
-        <td><code>people.[some_person].</code></td>
+        <td><code>people.</code></td>
         <td>Access a single person and its properties (name, email, director, shareholder, etc.)</td>
       </tr>
       <tr>
@@ -1284,7 +1337,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td colspan="2"><b>Adjustment Drop</b></td>
       </tr>
       <tr>
-        <td><code>adjustments.[adjustment_number].</code></td>
+        <td><code>adjustments.</code></td>
         <td>Return available properties for a single adjustment drop</td>
       </tr>
       <tr>
@@ -1325,11 +1378,15 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         </td>
       </tr>
       <tr>
-        <td><code>reconciliations.[reconciliation_handle].results.[variable_name]</code></td>
-        <td>Access results from other templates using the specific reconciliation handle and variable name, e.g., <code>reconciliations.[handle].results.[variable_name]</code></td>
+        <td><code>reconciliations.[reconciliation_handle].results.result_name</code></td>
+        <td>Access a result from another template by its name, e.g., <code>reconciliations.[handle].results.revenue_value</code></td>
       </tr>
       <tr>
-        <td><code>reconciliations.star</code></td>
+        <td><code>reconciliations.[reconciliation_handle].results.[variable_name]</code></td>
+        <td>Access a result from another template whose name is stored in a variable, e.g., <code>reconciliations.[handle].results.[variable_name]</code></td>
+      </tr>
+      <tr>
+        <td><code>reconciliations.starred</code></td>
         <td>Return reconciliations drop of all starred reconciliations</td>
       </tr>
       <tr>
@@ -1348,7 +1405,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Return available properties for the reports collection drop</td>
       </tr>
       <tr>
-        <td><code>reports.[report_handle].</code></td>
+        <td><code>reports.</code></td>
         <td>Return available properties for a single report drop</td>
       </tr>
       <tr>
@@ -1370,6 +1427,16 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
       <tr>
         <td colspan="2">&emsp;</td>
       </tr>
+      <tr>
+        <td colspan="2"><b>Firm Drops</b></td>
+      </tr>
+      <tr>
+        <td><code>firm.name</code></td>
+        <td>Return the name of the firm</td>
+      </tr>
+      <tr>
+        <td colspan="2">&emsp;</td>
+      </tr>
       <!-- External companies drops -->
       <tr>
         <td colspan="2"><b>External companies Drops</b></td>
@@ -1379,11 +1446,11 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Return period information from the external company</td>
       </tr>
       <tr>
-        <td><code>external_companies.period.accounts</code></td>
+        <td><code>external_companies.period.accounts.</code></td>
         <td>Return external company accounts information</td>
       </tr>
       <tr>
-        <td><code>external_companies.period.reconciliations</code></td>
+        <td><code>external_companies.period.reconciliations.</code></td>
         <td>Return external company reconciliations information</td>
       </tr>
       <tr>
@@ -1402,11 +1469,11 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Return period information from the consolidated company</td>
       </tr>
       <tr>
-        <td><code>consolidated_companies.period.accounts</code></td>
+        <td><code>consolidated_companies.period.accounts.</code></td>
         <td>Return consolidated company accounts information</td>
       </tr>
       <tr>
-        <td><code>consolidated_companies.period.adjustments</code></td>
+        <td><code>consolidated_companies.period.adjustments.</code></td>
         <td>Return consolidated company adjustments information</td>
       </tr>
       <tr>
@@ -1458,11 +1525,11 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td colspan="2"><b>Default</b></td>
       </tr>
       <tr>
-        <td><code>default</code></td>
+        <td><code>default:</code></td>
         <td>Add the default filter to set a fallback value when a variable is nil, false, or empty</td>
       </tr>
       <tr>
-        <td><code>allow_false</code></td>
+        <td><code>allow_false:</code></td>
         <td>Add the filter to allow falsy values not to be overwritten by defaults</td>
       </tr>
       <tr>
@@ -1477,7 +1544,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add filter to combine two arrays</td>
       </tr>
       <tr>
-        <td><code>split</code></td>
+        <td><code>split:</code></td>
         <td>Add filter to split a String into an array</td>
       </tr>
       <tr>
@@ -1489,7 +1556,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add filter to return the last value of an array</td>
       </tr>
       <tr>
-        <td><code>join</code></td>
+        <td><code>join:</code></td>
         <td>Add filter to transform an array into a String</td>
       </tr>
       <tr>
@@ -1516,27 +1583,27 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add filter to combine two collections</td>
       </tr>
       <tr>
-        <td><code>map</code></td>
+        <td><code>map:</code></td>
         <td>Add filter to create array from collection</td>
       </tr>
       <tr>
-        <td><code>range</code></td>
+        <td><code>range:</code></td>
         <td>Add filter to <strong>accounts collection</strong> to return accounts in a given range</td>
       </tr>
       <tr>
-        <td><code>group_by</code></td>
+        <td><code>group_by:</code></td>
         <td>Add filter to group items of collection by a specified field</td>
       </tr>
       <tr>
-        <td><code>index_by</code></td>
+        <td><code>index_by:</code></td>
         <td>Add filter to reference item by an alternate index</td>
       </tr>
       <tr>
-        <td><code>where</code></td>
+        <td><code>where:</code></td>
         <td>Add filter to create array from collection, only including items which meet specified condition </td>
       </tr>
       <tr>
-        <td><code>analytical_code</code></td>
+        <td><code>analytical_code:</code></td>
         <td>Add filter to <strong>accounts collection</strong> to return accounts for specified dimension/company code</td>
       </tr>
       <tr>
@@ -1551,75 +1618,75 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td colspan="2"><b>Date and Time</b></td>
       </tr>
       <tr>
-        <td><code>date:"%d/%m/%Y"</code></td>
+        <td><code>date:</code> (DD/MM/YYYY)</td>
         <td>Add filter for standard BE date formatting (DD/MM/YYYY)</td>
       </tr>
       <tr>
-        <td><code>date:"%F"</code></td>
+        <td><code>date:</code> (YYYY-MM-DD)</td>
         <td>Add filter for ISO date formatting (YYYY-MM-DD)</td>
       </tr>
       <tr>
-        <td><code>"now"</code></td>
+        <td><code>now</code></td>
         <td>Display today's date</td>
       </tr>
       <tr>
-        <td><code>localized_date</code></td>
+        <td><code>localized_date:</code></td>
         <td>Display a date according to the time-zone from where template is being executed</td>
       </tr>
       <tr>
-        <td><code>advance_years</code></td>
+        <td><code>advance_years:</code></td>
         <td>Add filter to advance date by specified number of years</td>
       </tr>
       <tr>
-        <td><code>advance_months</code></td>
+        <td><code>advance_months:</code></td>
         <td>Add filter to advance date by specified number of months</td>
       </tr>
       <tr>
-        <td><code>advance_weeks</code></td>
+        <td><code>advance_weeks:</code></td>
         <td>Add filter to advance date by specified number of weeks</td>
       </tr>
       <tr>
-        <td><code>advance_days</code></td>
+        <td><code>advance_days:</code></td>
         <td>Add filter to advance date by specified number of days</td>
       </tr>
       <tr>
-        <td><code>advance_hours</code></td>
+        <td><code>advance_hours:</code></td>
         <td>Add filter to advance date by specified number of hours</td>
       </tr>
       <tr>
-        <td><code>advance_minutes</code></td>
+        <td><code>advance_minutes:</code></td>
         <td>Add filter to advance date by specified number of minutes</td>
       </tr>
       <tr>
-        <td><code>advance_seconds</code></td>
+        <td><code>advance_seconds:</code></td>
         <td>Add filter to advance date by specified number of seconds</td>
       </tr>
       <tr>
-        <td><code>retract_years</code></td>
+        <td><code>retract_years:</code></td>
         <td>Add filter to retract date by specified number of years</td>
       </tr>
       <tr>
-        <td><code>retract_months</code></td>
+        <td><code>retract_months:</code></td>
         <td>Add filter to retract date by specified number of months</td>
       </tr>
       <tr>
-        <td><code>retract_weeks</code></td>
+        <td><code>retract_weeks:</code></td>
         <td>Add filter to retract date by specified number of weeks</td>
       </tr>
       <tr>
-        <td><code>retract_days</code></td>
+        <td><code>retract_days:</code></td>
         <td>Add filter to retract date by specified number of days</td>
       </tr>
       <tr>
-        <td><code>retract_hours</code></td>
+        <td><code>retract_hours:</code></td>
         <td>Add filter to retract date by specified number of hours</td>
       </tr>
       <tr>
-        <td><code>retract_minutes</code></td>
+        <td><code>retract_minutes:</code></td>
         <td>Add filter to retract date by specified number of minutes</td>
       </tr>
       <tr>
-        <td><code>retract_seconds</code></td>
+        <td><code>retract_seconds:</code></td>
         <td>Add filter to retract date by specified number of seconds</td>
       </tr>
       <tr>
@@ -1649,15 +1716,15 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add filter to return the absolute value of a number</td>
       </tr>
       <tr>
-        <td><code>ABS (function)</code></td>
+        <td><code>ABS</code></td>
         <td>Add function to return absolute value from wrapped input</td>
       </tr>
       <tr>
-        <td><code>ceil</code></td>
+        <td><code>ceil:</code></td>
         <td>Add filter to return value rounded-up</td>
       </tr>
       <tr>
-        <td><code>floor</code></td>
+        <td><code>floor:</code></td>
         <td>Add filter to return value rounded-down</td>
       </tr>
       <tr>
@@ -1665,7 +1732,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add filter to return a value in the currency format</td>
       </tr>
       <tr>
-        <td><code>&emsp;invert</code></td>
+        <td><code>&emsp;invert:</code></td>
         <td>Add filter to invert value of inputed accounts - <em>only</em> works with currency filter</td>
       </tr>
       <tr>
@@ -1673,7 +1740,7 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add filter to convert value to the nearest whole number</td>
       </tr>
       <tr>
-        <td><code>INT (function)</code></td>
+        <td><code>INT</code></td>
         <td>Add function to convert wrapped input to nearest whole number</td>
       </tr>
       <tr>
@@ -1693,23 +1760,23 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add filter to return s rounded value (with default of two decimal places)</td>
       </tr>
       <tr>
-        <td><code>modulo</code></td>
+        <td><code>modulo:</code></td>
         <td>Add filter to divide value by a number and return the remainder</td>
       </tr>
       <tr>
-        <td><code>MAX (function)</code></td>
+        <td><code>MAX</code></td>
         <td>Add the MAX function to return the largest value of an array of numbers</td>
       </tr>
       <tr>
-        <td><code>MIN (function)</code></td>
+        <td><code>MIN</code></td>
         <td>Add the MIN function to return the smallest value in an array of numbers</td>
       </tr>
       <tr>
-        <td><code>at_least</code></td>
+        <td><code>at_least:</code></td>
         <td>Add filter to limit input to a minimum value</td>
       </tr>
       <tr>
-        <td><code>at_most</code></td>
+        <td><code>at_most:</code></td>
         <td>Add filter to limit input to a maximum value</td>
       </tr>
       <tr>
@@ -1720,11 +1787,11 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td colspan="2"><b>String</b></td>
       </tr>
       <tr>
-        <td><code>remove</code></td>
+        <td><code>remove:</code></td>
         <td>Add filter to removes substring from a given string</td>
       </tr>
       <tr>
-        <td><code>replace</code></td>
+        <td><code>replace:</code></td>
         <td>Add filter to replace substring A with substring B within a given string</td>
       </tr>
       <tr>
@@ -1740,11 +1807,11 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add filter to capitalise <em>each</em> word in a given string</td>
       </tr>
       <tr>
-        <td><code>append</code></td>
+        <td><code>append:</code></td>
         <td>Add filter to attach String B to the end of String A</td>
       </tr>
       <tr>
-        <td><code>prepend</code></td>
+        <td><code>prepend:</code></td>
         <td>Add filter to attach String B at the start of String B</td>
       </tr>
       <tr>
@@ -1756,11 +1823,11 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td>Add filter to string any whitespaces at the start and end of a given string</td>
       </tr>
       <tr>
-        <td><code>default</code></td>
+        <td><code>default:</code></td>
         <td>Add attribute to a string variable to return a default value <em>if</em> no value stored in the variable</td>
       </tr>
       <tr>
-        <td><code>slice</code></td>
+        <td><code>slice:</code></td>
         <td>Add filter to return a substring of a given String, beginning from a certain index for a certain length</td>
       </tr>
       <tr>
@@ -1875,11 +1942,11 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td colspan="2"><b>HTML Attributes</b></td>
       </tr>
       <tr>
-        <td><code>class</code></td>
+        <td><code>class=</code></td>
         <td>Add <code>class</code> attribute to HTML elements</td>
       </tr>
       <tr>
-        <td><code>colspan</code></td>
+        <td><code>colspan=</code></td>
         <td>Add <code>colspan</code> attribute to HTML <code>&lt;td&gt;</code> or <code>&lt;th&gt;</code> element</td>
       </tr>
       <tr>
@@ -1983,15 +2050,15 @@ If you position your cursor at the end of a drop e.g. [period.accounts] and pres
         <td colspan="2"><i>Color and Styling Classes</i></td>
       </tr>
       <tr>
-        <td><code>usr-border-color-*</code></td>
+        <td><code>usr-border-color-</code></td>
         <td>Add class to set table cell border color in Hex</td>
       </tr>
       <tr>
-        <td><code>usr-background-color-*</code></td>
+        <td><code>usr-background-color-</code></td>
         <td>Add class to set table cell background color in Hex</td>
       </tr>
       <tr>
-        <td><code>usr-indent-*</code></td>
+        <td><code>usr-indent-</code></td>
         <td>Add <code>usr-indent-*</code> class to indent content</td>
       </tr>
       <tr>
