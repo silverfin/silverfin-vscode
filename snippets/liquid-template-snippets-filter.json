@@ -1,11 +1,11 @@
 {
   "default filter": {
-    "prefix": "default",
+    "prefix": "default:",
     "body": "| default:\"${1:fallback value}\"",
     "description": "Add the \"default\" filter to set a fallback value when a variable is nil, false, or empty\nExample: {{ company.company_form | default:\"NV\" }}"
   },
   "allow_false filter": {
-    "prefix": "allow_false",
+    "prefix": "allow_false:",
     "body": ", allow_false:true",
     "description": "Add the \"allow_false\" filter to allow falsy values not to be overwritten by default values"
   },
@@ -18,7 +18,7 @@
     "description": "Add the \"concat\" filter to combine two arrays/collections\nPlease note duplicate items will NOT be removed"
   },
   "split filter": {
-    "prefix": "Split",
+    "prefix": "split:",
     "body": "| split:\"${1:delimiter}\"",
     "description": "Add the \"split\" filter to split a String into an array\nDelimiter argument will determine where to split items"
   },
@@ -33,7 +33,7 @@
     "description": "Add the \"last\" filter to return last value of an array"
   },
   "Join filter": {
-    "prefix": "join",
+    "prefix": "join:",
     "body": "| join:\"${1:delimiter}\"",
     "description": "Add the \"join\" filter to combine each item in array into a single String\nDelimiter argument will determine character(s) to insert between items"
   },
@@ -61,32 +61,32 @@
 
 
   "map filter": {
-    "prefix": "map",
+    "prefix": "map:",
     "body": "| map:\"${1:field}\"",
     "description": "Add the \"map\" filter to create an array from a collection\nField argument specifies what property from collection to map to array"
   },
   "range filter": {
-    "prefix": "range",
+    "prefix": "range:",
     "body": "| range:\"${1:range}\"",
     "description": "Add the \"range\" filter to an accounts collection to return accounts in the given range"
   },
   "group filter": {
-    "prefix": "group_by",
+    "prefix": "group_by:",
     "body": "| group_by:\"${1:field}\"",
     "description": "Add the \"group_by\" filter to group items by a specified field\nItems will be grouped where specified field is identical"
   },
   "index by filter": {
-    "prefix": "index_by",
+    "prefix": "index_by:",
     "body": "| index_by:\"${1:field}\"",
     "description": "Add the \"index_by\" filter to reference items by an alternate index"
   },
   "where filter": {
-    "prefix": "where",
+    "prefix": "where:",
     "body": "| where:\"${1:key}\",\"${1:value}\"",
     "description": "Add the \"where\" filter to create array from collection, only including items which meet specified condition\nKey and Value arguments specify value of valid item property"
   },
   "analytical_code filter": {
-    "prefix": "analytical_code",
+    "prefix": "analytical_code:",
     "body": "| analytical_code:${1:dimension.code}",
     "description": "Add the \"analytical_code\" filter to an accounts collection to return accounts for specified dimension/company code\nOften used within a \"for dimension in company.analytical_type_n_codes\" for loop"
   },
@@ -99,92 +99,92 @@
 
 
   "Date filter - DD/MM/YYYY format": {
-    "prefix": "date: DD/MM/YYYY",
+    "prefix": "date:",
     "body": "| date:\"%d/%m/%Y\"",
     "description": "Standard date format: DD/MM/YYYY."
   },
   "Date filter - YYYY-MM-DD format": {
-    "prefix": "date: YYYY-MM-DD",
+    "prefix": "date:",
     "body": "| date:\"%F\"",
     "description": "Comparison date format: YYYY-MM-DD.\nRequired for calculations or comparisons between multiple dates."
   },
   "now constant": {
-    "prefix": "\"now\"",
+    "prefix": "now",
     "body": "{{ \"now\" | date:\"${1:date-format}\" }}",
     "description": "Display today's date"
   },
   "localized_date filter": {
-    "prefix": "localized_date",
+    "prefix": "localized_date:",
     "body": "| localized_date:\"${1:date-format}\"",
     "description": "Display a date according to the time-zone from where the template is being executed"
   },
   "advance_years filter": {
-    "prefix": "advance_years",
+    "prefix": "advance_years:",
     "body": "| advance_years:${1:year(s)}",
     "description": "Add the \"advance_years\" filter to advance date by specified number of years"
   },
   "advance_months filter": {
-    "prefix": "advance_months",
+    "prefix": "advance_months:",
     "body": "| advance_months:${1:month(s)}",
     "description": "Add the \"advance_months\" filter to advance date by specified number of months"
   },
   "advance_weeks filter": {
-    "prefix": "advance_weeks",
+    "prefix": "advance_weeks:",
     "body": "| advance_weeks:${1:week(s)}",
     "description": "Add the \"advance_weeks\" filter to advance date by specified number of weeks"
   },
   "advance_days filter": {
-    "prefix": "advance_days",
+    "prefix": "advance_days:",
     "body": "| advance_days:${1:day(s)}",
     "description": "Add the \"advance_days\" filter to advance date by specified number of days"
   },
   "advance_hours filter": {
-    "prefix": "advance_hours",
+    "prefix": "advance_hours:",
     "body": "| advance_hours:${1:hour(s)}",
     "description": "Add the \"advance_hours\" filter to advance date by specified number of hours"
   },
   "advance_minutes filter": {
-    "prefix": "advance_minutes",
+    "prefix": "advance_minutes:",
     "body": "| advance_minutes:${1:minute(s)}",
     "description": "Add the \"advance_minutes\" filter to advance date by specified number of minutes"
   },
   "advance_seconds filter": {
-    "prefix": "advance_seconds",
+    "prefix": "advance_seconds:",
     "body": "| advance_seconds:${1:second(s)}",
     "description": "Add the \"advance_seconds\" filter to advance date by specified number of seconds"
   },
   "retract_years filter": {
-    "prefix": "retract_years",
+    "prefix": "retract_years:",
     "body": "| retract_years:${1:year(s)}",
     "description": "Add the \"retract_years\" filter to retract date by specified number of years"
   },
   "retract_months filter": {
-    "prefix": "retract_months",
+    "prefix": "retract_months:",
     "body": "| retract_months:${1:month(s)}",
     "description": "Add the \"retract_months\" filter to retract date by specified number of months"
   },
   "retract_weeks filter": {
-    "prefix": "retract_weeks",
+    "prefix": "retract_weeks:",
     "body": "| retract_weeks:${1:week(s)}",
     "description": "Add the \"retract_weeks\" filter to retract date by specified number of weeks"
   },
   "retract_days filter": {
-    "prefix": "retract_days",
+    "prefix": "retract_days:",
     "body": "| retract_days:${1:day(s)}",
     "description": "Add the \"retract_days\" filter to retract date by specified number of days"
   },
   "retract_hours filter": {
-    "prefix": "retract_hours",
+    "prefix": "retract_hours:",
     "body": "| retract_hours:${1:hour(s)}",
     "description": "Add the \"retract_hours\" filter to retract date by specified number of hours"
   },
   "retract_minutes filter": {
-    "prefix": "retract_minutes",
+    "prefix": "retract_minutes:",
     "body": "| retract_minutes:${1:minute(s)}",
     "description": "Add the \"retract_minutes\" filter to retract date by specified number of minutes"
   },
   "retract_seconds filter": {
-    "prefix": "retract_seconds",
+    "prefix": "retract_seconds:",
     "body": "| retract_seconds:${1:number(s)}",
     "description": "Add the \"retract_seconds\" filter to retract date by specified number of seconds"
   },
@@ -211,17 +211,17 @@
     "description": "Return the absolute value of a number"
   },
   "ABS function": {
-    "prefix": "ABS(",
+    "prefix": "ABS",
     "body": "ABS(${1:value})",
     "description": "Return absolute value of wrapped input value"
   },
   "ceil filter": {
-    "prefix": "ceil",
+    "prefix": "ceil:",
     "body": "| ceil:${1:-10 to 10}",
     "description": "Rounds the input value up:\n  ceil:0 to the nearest whole number\n  ceil:1 to the nearest 0.1\n  ceil:-1 to the nearest 10"
   },
   "floor filter": {
-    "prefix": "floor",
+    "prefix": "floor:",
     "body": "| floor:${1:-10 to 10}",
     "description": "Rounds the input value down:\n  floor:0 to the nearest whole number\n  floor:1 to the nearest 0.1\n  floor:-1 to the nearest 10"
   },
@@ -236,7 +236,7 @@
     "description": "Apply currency format:\n  currency:0 display no decimal places\n  currency:2 display 2 decimal places\n  currency:-3 hide first 3 decimals"
   },
   "invert filter": {
-    "prefix": "invert",
+    "prefix": "invert:",
     "body": "invert:true",
     "description": "Invert value of accounts\nOnly works with the currency filter"
   },
@@ -281,7 +281,7 @@
     "description": "Apply rounding:\n  round:0 round to 0 decimal places\n  round:4 round to 4 decimal places\n  round:-1 round to the nearest 10"
   },
   "modulo filter": {
-    "prefix": "modulo",
+    "prefix": "modulo:",
     "body": "| modulo:${1:value}",
     "description": "Divide by value and return the remainder"
   },
@@ -296,12 +296,12 @@
     "description": "Apply MIN function to wrapped array"
   },
   "at least filter": {
-    "prefix": "at_least",
+    "prefix": "at_least:",
     "body": "| at_least:${1:value}",
     "description": "Limit to minimum specified value"
   },
   "at most filter": {
-    "prefix": "at_most",
+    "prefix": "at_most:",
     "body": "| at_most:${1:value}",
     "description": "Limit to maximum specified value"
   },
@@ -309,12 +309,12 @@
 
 
   "remove filter": {
-    "prefix": "remove",
+    "prefix": "remove:",
     "body": "| remove:\"${1:sub-string}\"",
     "description": "Remove specified value from a String"
   },
   "replace filter": {
-    "prefix": "replace",
+    "prefix": "replace:",
     "body": "| replace:\"${1:target sub-string}\",\"${2:replacement sub-string}\"",
     "description": "Replace target sub-string with replacement sub-string"
   },
@@ -334,12 +334,12 @@
     "description": "Capitalize each word of a String"
   },
   "append filter": {
-    "prefix": "append",
+    "prefix": "append:",
     "body": "| append:\"${1:String to add}\"",
     "description": "Add String to the end of a String"
   },
   "prepend filter": {
-    "prefix": "prepend",
+    "prefix": "prepend:",
     "body": "| prepend:\"${1:String to add}\"",
     "description": "Add String to the beginning of a String"
   },
@@ -349,7 +349,7 @@
     "description": "Remove leading and trailing whitespaces"
   },
   "slice filter": {
-    "prefix": "slice",
+    "prefix": "slice:",
     "body": "| slice:${1:start}, ${2:end}",
     "description": "Return sub-string of a String\nFirst argument specifies index of starting character\nSecond argument specifies index of character sub-string goes up to"
   },
@@ -364,8 +364,8 @@
     "description": "Convert newline characters to HTML line breaks"
   },
   "string_value drop": {
-    "prefix": ".string_value",
-    "body": ".string_value",
+    "prefix": "string_value",
+    "body": "string_value",
     "description": "Convert variable or drop to a String value"
   },
   "url_encode": {
